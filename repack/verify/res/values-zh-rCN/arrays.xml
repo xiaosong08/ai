@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ui_d_decoration_anchors">
+        <item>居中</item>
+        <item>偏上</item>
+        <item>偏下</item>
+        <item>自行裁切</item>
+    </string-array>
+    <string-array name="ui_d_gravity_modes">
+        <item>正常</item>
+        <item>左右翻转</item>
+        <item>上下翻转</item>
+        <item>反转 180 度</item>
+    </string-array>
+</resources>

@@ -1,0 +1,343 @@
+.class public final synthetic Lrk5;
+.super Ljava/lang/Object;
+.source "r8-map-id-d61f2a04e488500f9480c4d830f73b9d820f59d62c4432bb0e984cb48c8cac95"
+
+# interfaces
+.implements Lqp1;
+
+
+# static fields
+.field public static final a:Lrk5;
+
+.field private static final descriptor:Liw5;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lrk5;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lrk5;->a:Lrk5;
+
+    .line 7
+    .line 8
+    new-instance v1, Lqz4;
+
+    .line 9
+    .line 10
+    const-string v2, "com.maplesu.core.ui.navigation3.Route.ExecuteModuleAction"
+
+    .line 11
+    .line 12
+    const/4 v3, 0x2
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, Lqz4;-><init>(Ljava/lang/String;Lqp1;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "moduleId"
+
+    .line 17
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    invoke-virtual {v1, v0, v2}, Lqz4;->k(Ljava/lang/String;Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "fromShortcut"
+
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-virtual {v1, v0, v2}, Lqz4;->k(Ljava/lang/String;Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    sput-object v1, Lrk5;->descriptor:Liw5;
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lpr0;)Ljava/lang/Object;
+    .locals 9
+
+    .line 1
+    sget-object p0, Lrk5;->descriptor:Liw5;
+
+    .line 2
+    .line 3
+    invoke-interface {p1, p0}, Lpr0;->C(Liw5;)Lkk0;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    move v3, v0
+
+    .line 11
+    move v4, v1
+
+    .line 12
+    move v6, v4
+
+    .line 13
+    move-object v5, v2
+
+    .line 14
+    :goto_0
+    if-eqz v3, :cond_3
+
+    .line 15
+    .line 16
+    invoke-interface {p1, p0}, Lkk0;->i(Liw5;)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v7
+
+    .line 20
+    const/4 v8, -0x1
+
+    .line 21
+    if-eq v7, v8, :cond_2
+
+    .line 22
+    .line 23
+    if-eqz v7, :cond_1
+
+    .line 24
+    .line 25
+    if-ne v7, v0, :cond_0
+
+    .line 26
+    .line 27
+    invoke-interface {p1, p0, v0}, Lkk0;->t(Liw5;I)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v6
+
+    .line 31
+    or-int/lit8 v4, v4, 0x2
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_0
+    invoke-static {v7}, Lct2;->e(I)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-object v2
+
+    .line 38
+    :cond_1
+    invoke-interface {p1, p0, v1}, Lkk0;->p(Liw5;I)Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v5
+
+    .line 42
+    or-int/lit8 v4, v4, 0x1
+
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_2
+    move v3, v1
+
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_3
+    invoke-interface {p1, p0}, Lkk0;->a(Liw5;)V
+
+    .line 48
+    .line 49
+    .line 50
+    new-instance p0, Ltk5;
+
+    .line 51
+    .line 52
+    invoke-direct {p0, v4, v5, v6}, Ltk5;-><init>(ILjava/lang/String;Z)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-object p0
+.end method
+
+.method public final b()[Ldq2;
+    .locals 2
+
+    .line 1
+    const/4 p0, 0x2
+
+    .line 2
+    new-array p0, p0, [Ldq2;
+
+    .line 3
+    .line 4
+    sget-object v0, Lmc6;->a:Lmc6;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    aput-object v0, p0, v1
+
+    .line 8
+    .line 9
+    sget-object v0, Luy;->a:Luy;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    aput-object v0, p0, v1
+
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+.method public final c()Liw5;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lrk5;->descriptor:Liw5;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final d(Lbc6;Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p2, Ltk5;
+
+    .line 2
+    .line 3
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object p0, Lrk5;->descriptor:Liw5;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, p0}, Lbc6;->d(Liw5;)Llk0;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    iget-object v0, p2, Ltk5;->i:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iget-boolean p2, p2, Ltk5;->j:Z
+
+    .line 15
+    .line 16
+    move-object v1, p1
+
+    .line 17
+    check-cast v1, Lbc6;
+
+    .line 18
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    invoke-virtual {v1, p0, v2, v0}, Lbc6;->w(Liw5;ILjava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-interface {v1, p0}, Llk0;->b(Liw5;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_0
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    if-eqz p2, :cond_1
+
+    .line 31
+    .line 32
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 33
+    invoke-virtual {v1, p0, v0, p2}, Lbc6;->f(Liw5;IZ)V
+
+    .line 34
+    .line 35
+    .line 36
+    :cond_1
+    invoke-interface {p1, p0}, Llk0;->a(Liw5;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+.end method

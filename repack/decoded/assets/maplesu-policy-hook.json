@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "controlAbi": 2,
+  "generatedAt": "2026-12-08T02:47:57.237135+00:00",
+  "images": [
+    {
+      "asset": "maplesu/policy-hook/b9991b90faeb15a9305fd19c707e70b9c301058a.ko",
+      "sha256": "58aa7c747562e58092514f5a08944526e9905cb48c639ec99027c42e0baec6f5",
+      "bytes": 38536,
+      "buildId": "b9991b90faeb15a9305fd19c707e70b9c301058a",
+      "kernelRelease": "6.1.25-android14-11-o-gf12b379cb280",
+      "pageSize": 4096
+    },
+    {
+      "asset": "maplesu/policy-hook/dd2cf7af96b056206a703b1de7bbe4bc5fd43e0d.ko",
+      "sha256": "acf87a55293f0591b4e0b00acd21409cc367b0d9f5c0d9e818c1ab5bdbeec21a",
+      "bytes": 39000,
+      "buildId": "dd2cf7af96b056206a703b1de7bbe4bc5fd43e0d",
+      "kernelRelease": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+      "pageSize": 4096
+    },
+    {
+      "asset": "maplesu/policy-hook/2c5cbae8a262025cafc6a8318c7e8e2677b44990.ko",
+      "sha256": "a90cf57c5deca0129edcd4eafc1eb0a2b1af238af7d70a4e01438c173140ddf0",
+      "bytes": 39048,
+      "buildId": "2c5cbae8a262025cafc6a8318c7e8e2677b44990",
+      "kernelRelease": "6.12.58-android16-6-g376529f3e739-ab15072794-4k",
+      "pageSize": 4096
+    }
+  ]
+}

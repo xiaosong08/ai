@@ -1,0 +1,1619 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: aRuPcb/EcevRpBv/U+dmDvPrNGhfvAc94YslhCscSAQ=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: HA8Jc427Pa6R9l2Q4idY9SjCOpoeqcHbFIQOgDVwnds=
+
+Name: DebugProbesKt.bin
+SHA-256-Digest: MvjrZASAgrvc8uAZ5XDzKUfPA/FxpWAmNyVHUt99vVI=
+
+Name: META-INF/services/la
+SHA-256-Digest: 6HV5pLZU+ntmBBhW5Z/eoZ3cHQarzpxLO65zi1iUtk4=
+
+Name: META-INF/services/zo0
+SHA-256-Digest: +Qo53sya22zDmwwkNeGOAlWhk+ijasGLkgLoug4PkEg=
+
+Name: assets/PublicSuffixDatabase.list
+SHA-256-Digest: V1xrUpvgOCVq3G4N9vM8rRh2rVK68DzvYmi6nmYENcU=
+
+Name: assets/dexopt/baseline.prof
+SHA-256-Digest: v9oV3ZQwpz0r50ivRlv+8STEn+JnQqeS09ODtOwYuuM=
+
+Name: assets/dexopt/baseline.profm
+SHA-256-Digest: tbIN+/THXp3VrhywjQca8GwbTz5XcCQPTjQEuwqrVBc=
+
+Name: assets/ghostlock/5.10.236-android12-9-00014-gb97c62c4e7d1-ab1343
+ 6420.conf
+SHA-256-Digest: 0aWUxo8o9tR+WLgyXiPnzii+YJzIzCneQmiQ1Er+3fw=
+
+Name: assets/ghostlock/5.15-template.conf
+SHA-256-Digest: 41n8+DeFnKSf1V92K9CBWV4SyDbgrxHa1A7MobzmASQ=
+
+Name: assets/ghostlock/5.15.119-android13-8-g6ff5097ee32a-ab1764665171
+ .conf
+SHA-256-Digest: 3jYZPb3pvjwTQpFOfQwx/2qK3oJBPiGoihqh+WLGI2U=
+
+Name: assets/ghostlock/5.15.167-android13-8-00017-gb1f32b310a30-ab1282
+ 6353.conf
+SHA-256-Digest: ZlbvokiSSe1nJmZFnVjXo7WV1wSQf+nzW5z8cfLttDA=
+
+Name: assets/ghostlock/5.15.178-android13-8-00025-g7feb0b0b7cd8-ab1413
+ 4651.conf
+SHA-256-Digest: Bd4/1YXQbBVYBSajHhRNFPGXWXcBPglTY6qFJaEjKKw=
+
+Name: assets/ghostlock/5.15.189-android13-8-00004-g1c3825f8ac0a-ab1411
+ 0541.conf
+SHA-256-Digest: DPEfO7DvJNowG9X4eIXYF4reZhJKCxqgNah9T/EUAYU=
+
+Name: assets/ghostlock/5.15.189-android13-8-00016-g51bba4309aac-ab1454
+ 6557.conf
+SHA-256-Digest: w1Nie1X6u3TOFhRz2zS3Wv40PvwdDljxmeJINp7YFd8=
+
+Name: assets/ghostlock/5.15.206-android13-8-00056-g3f87b8704e9e-ab1568
+ 3575.conf
+SHA-256-Digest: XFY3VzQ/uWs2hAFI99dUoL282Hdvr2VWMttRSCeEoWw=
+
+Name: assets/ghostlock/5.15.41-android13-8-g8dc4c75ab7d8-ab1673212412.
+ conf
+SHA-256-Digest: xQwOn6rcwoRNcLTTSSduHt7WUPzJz2Lsagag5/e2peE=
+
+Name: assets/ghostlock/6.1-template.conf
+SHA-256-Digest: tKGorzpug/fd18WpfD+nfOu66iJsOTT6KbWlP8OklFI=
+
+Name: assets/ghostlock/6.1.115-android14-11-ga2521ca27699-ab13294383.c
+ onf
+SHA-256-Digest: aGfAMMOBGtSfu8ojGd+MapRVsOnMlpv179M1ObJkCQY=
+
+Name: assets/ghostlock/6.1.118-android14-11-ga3b9c44908dd-ab13320413.c
+ onf
+SHA-256-Digest: 7boFPATgzTTCaG0pwVKT8mGBsqRlLOlAW86Y9Iy5LcU=
+
+Name: assets/ghostlock/6.1.118-android14-11-gca0ef6d17716-ab13624819.c
+ onf
+SHA-256-Digest: HGe3ymyC3TipSj/n9ZEKObh9GBhLvmJeJSj+C1HrnR0=
+
+Name: assets/ghostlock/6.1.134-android14-11-maybe-dirty.conf
+SHA-256-Digest: YB5eH7KrGWkpFlUPwTGwnwKBuzyzUJa0JXM2+DwXWoU=
+
+Name: assets/ghostlock/6.1.138-android14-11-g0c3d559bcd85-ab14529422.c
+ onf
+SHA-256-Digest: LY9lHplAmsvv0BpyHKnfxDjWipwX+h810CNZdq6qiSE=
+
+Name: assets/ghostlock/6.1.138-android14-11-g151cf2b6bfbe-ab13719792.c
+ onf
+SHA-256-Digest: nNhuGn10rhMi3nrWRVT8Kg28SQrlh4PSUSMPwvGtGtk=
+
+Name: assets/ghostlock/6.1.138-android14-11-g2ecae636cf9b-ab14676408.c
+ onf
+SHA-256-Digest: jFE6xQyVfk0OL1+ERAfV/oC6Ow2CjTeiaRsfw5hvmRg=
+
+Name: assets/ghostlock/6.1.138-android14-11-g44bda9e8f6e9-ab13792638.c
+ onf
+SHA-256-Digest: z1lG+GcZu68MuypCph57YC8SxPtPpm6SvtHh6rYveWw=
+
+Name: assets/ghostlock/6.1.138-android14-11-g51f8c580613d-ab13911623.c
+ onf
+SHA-256-Digest: nTs8VhVsjrlHNptWL7i8CCi1mYMKBhC+Pn3ISay6Or0=
+
+Name: assets/ghostlock/6.1.138-android14-11-g6ab8c9a86a33-ab14396278.c
+ onf
+SHA-256-Digest: 2YMueTo5LmLZtlA5fL77fqFAhP45+JiF5ZeP+3zEyNg=
+
+Name: assets/ghostlock/6.1.138-android14-11-g965475777129-mi.conf
+SHA-256-Digest: kxieQoAFvF8j6uKKsprOOPPUh+CM7fGzsnbvBORsjss=
+
+Name: assets/ghostlock/6.1.145-android14-11-g09f1c0074ad7-ab14226177.c
+ onf
+SHA-256-Digest: sUVgfaNvIDRsIHjPYTqLyXYfQ5Xbf+JiBUX79ktJSuU=
+
+Name: assets/ghostlock/6.1.145-android14-11-g11c274d0441f-ab14259673.c
+ onf
+SHA-256-Digest: Modn+exEKGpxOtmxJM2e+oH065ZBlKfwZB1bvFhKLzw=
+
+Name: assets/ghostlock/6.1.145-android14-11-g74d1702dab4d-ab14669069.c
+ onf
+SHA-256-Digest: PoOrEbijRIP60liN9OzjLTfKr5M3NUNiRcUKc95kI2c=
+
+Name: assets/ghostlock/6.1.145-android14-11-g9b69cc399ae1-ab14819715.c
+ onf
+SHA-256-Digest: z7CE0Zc01yVxklvJw5bNn1DJXZJDj5/Pt9WxcIbEjUc=
+
+Name: assets/ghostlock/6.1.145-android14-11-geaa643a2c0ee-ab14763719.c
+ onf
+SHA-256-Digest: Ezd0RkLEmqES8oIXztvFOLqEj3IpusVVWiqJw3FgKT8=
+
+Name: assets/ghostlock/6.1.157-android14-11-g82d681c9b06b-ab14634535.c
+ onf
+SHA-256-Digest: e+uWMm/vDp/32/f1TDLlm+GNoQks0P4fuGXj2HOynTo=
+
+Name: assets/ghostlock/6.1.157-android14-11-ga8b0b542991e-ab15601211.c
+ onf
+SHA-256-Digest: mYLXAc7QHrV92o1OCFyYfy80ApxRkDwO25PkF0+F70I=
+
+Name: assets/ghostlock/6.1.157-android14-11-gbd23337e42e7-ab14791245.c
+ onf
+SHA-256-Digest: /zdVpooYFOdTu0nn+BnX6P+mTf0xZWJnAbEvh3JLO+w=
+
+Name: assets/ghostlock/6.1.162-android14-11-g5e8b0cffebd1-ab15202165.c
+ onf
+SHA-256-Digest: 7KG2YBctpCV7ZQR5EVQ7Y5dZOGAUYqpJga6vpEfnfIM=
+
+Name: assets/ghostlock/6.1.162-android14-11-g752d9c17787d-ab15574904.c
+ onf
+SHA-256-Digest: yvJtYke1ZM39EFuwgvWjkMDY/IedYyZWZ2rdLxMpucA=
+
+Name: assets/ghostlock/6.1.162-android14-11-gce140c0e5bf5-ab15450923.c
+ onf
+SHA-256-Digest: DleAVhrZgUfLoAtHoLt5vgSEOfLwO5QWlDUKnlyP/ok=
+
+Name: assets/ghostlock/6.1.25-android14-11-maybe-dirty.conf
+SHA-256-Digest: fRF1MN0URiygx31ewlKJFhd+jGh7VIQ+IEWBiNfE1WA=
+
+Name: assets/ghostlock/6.1.78-android14-11-gb6577b760481-ab12075023.co
+ nf
+SHA-256-Digest: AvsyyArPSIh8xhlhWrqy5oO4eYeFXYuTYNAPkLw6qpk=
+
+Name: assets/ghostlock/6.12-template.conf
+SHA-256-Digest: AVsvWlC1bQIZSCVNpRFcgJsS2whRDidZe5ZTOmcWm14=
+
+Name: assets/ghostlock/6.12.23-android16-5-g16e473de48a3-abogki4626542
+ 44-4k.conf
+SHA-256-Digest: YTo/jXm5OMosnUjDc5qj5kppZJ+JbbCQMLPdnIKP4RE=
+
+Name: assets/ghostlock/6.12.23-android16-5-g75e9b1c7ae7c-abogki4639450
+ 75-4k.conf
+SHA-256-Digest: /bw8h1z9f1as+kXKFYi2lUkcojZNYaUv/NU3kfUavsw=
+
+Name: assets/ghostlock/6.12.23-android16-5-g82efd98459a2-ab14457512-4k
+ .conf
+SHA-256-Digest: cP8rxrTx8EB+KS5QQ2780t/B5Bn8yWYHBCTTHisAjfI=
+
+Name: assets/ghostlock/6.12.23-android16-5-ga8f88ad96df3-ab13929693-4k
+ .conf
+SHA-256-Digest: fq76oSE6JofUChPqmdbmCHTaK7VrnVjIbpoqDpZaZsc=
+
+Name: assets/ghostlock/6.12.23-android16-5-gb2a876903b49-ab14541642-4k
+ .conf
+SHA-256-Digest: XZdao8YJIJslE/fnsdwZmf/lppfh3WYTSUubguHsavA=
+
+Name: assets/ghostlock/6.12.23-android16-5-gf1bdb13583da-ab13761046-4k
+ .conf
+SHA-256-Digest: bmNdi3bdmteIiIGN1WsyFbWQ8bLb69xkd+kzUSTOwFQ=
+
+Name: assets/ghostlock/6.12.30-android16-5-g1750f757fabe-ab13938768-4k
+ .conf
+SHA-256-Digest: p34hsbSbYcwMfpvQpQR4vejcgHFLQeaOR9qKUdag4eY=
+
+Name: assets/ghostlock/6.12.30-android16-5-g6e872b4863d6-ab13847919-4k
+ .conf
+SHA-256-Digest: wIQjVei7c2lPl89CotKXd52vKb92kpKFLhkd8L/rc0M=
+
+Name: assets/ghostlock/6.12.38-android16-5-g1d46253471dd-ab15048002-4k
+ .conf
+SHA-256-Digest: 5eWlAcIf744yS3wwDVVURTu/zAG97ax/9IllIlmaOMo=
+
+Name: assets/ghostlock/6.12.38-android16-5-g3c4da6410bcb-ab13872285-4k
+ .conf
+SHA-256-Digest: kuBf+HErHIUlFdTTez9EFpmHrEKRn8q2RRVHSsA2saM=
+
+Name: assets/ghostlock/6.12.38-android16-5-g665eafb62659-ab14778838-4k
+ .conf
+SHA-256-Digest: 9M+dyDRuenOq4kQ9huWps2sYs1sPxTg4h6xCad/UXTU=
+
+Name: assets/ghostlock/6.12.38-android16-5-g74ad46052215-ab14494108-4k
+ .conf
+SHA-256-Digest: cAXH4aHeu6ggQ3kJNr1pUV3zB1ZLLMTQFuxYweFKzbc=
+
+Name: assets/ghostlock/6.12.38-android16-5-g844001fb8721-ab14552068-4k
+ .conf
+SHA-256-Digest: gFIoR6FHoacvT3bkEfe9KIVFY+6mSw6gFjd/4UHFmwM=
+
+Name: assets/ghostlock/6.12.38-android16-5-gb575a0b6e647-ab14355190-4k
+ .conf
+SHA-256-Digest: 7vzcNIuxDpSHVxOCuztaomOPptsIs6UFXz7Cj6ICCN0=
+
+Name: assets/ghostlock/6.6-template.conf
+SHA-256-Digest: cZA5lNlBl6J2HnRTw4bPTjYobH4d3yY5EowibiWtDbs=
+
+Name: assets/ghostlock/6.6.102-android15-8-gab8eb70a71b8-ab14350911-4k
+ .conf
+SHA-256-Digest: XmOvELTLcGy7cDONY3pxSF0tY0WrzcCBa7QC50LrHbk=
+
+Name: assets/ghostlock/6.6.102-android15-8-gb01b41c2647c-ab15574720-4k
+ .conf
+SHA-256-Digest: 6SSGWO72uKz4HSoZZ5uaPoO2wNSbhpMKYZnL1RSt2Zk=
+
+Name: assets/ghostlock/6.6.102-android15-8-gfe76d1bc97fd-ab14689815-4k
+ .conf
+SHA-256-Digest: GDm03NpdeQehSvRH+B579Nci1KM5ckHqKZYC13sk3vs=
+
+Name: assets/ghostlock/6.6.118-android15-8-g21be90ecfb5e-ab15480137-4k
+ .conf
+SHA-256-Digest: 7hGTqcrhTSGeJRplUhvVhxA5n6/Eyzu2UH2Z4tOJh4w=
+
+Name: assets/ghostlock/6.6.118-android15-8-g2e6b9c3812c5-ab15114928-4k
+ .conf
+SHA-256-Digest: RktkLk0lL5vfHel32l5QqHNPuGBY1vtqJrk5I0xunXs=
+
+Name: assets/ghostlock/6.6.118-android15-8-g608a629fedf7-ab15154340-4k
+ .conf
+SHA-256-Digest: OkpvEZhB4FO+anu2jlzotzCOafJ4gtQBx+sJkVy4n8Y=
+
+Name: assets/ghostlock/6.6.118-android15-8-g93e223c276e7-abogki5007820
+ 43-4k.conf
+SHA-256-Digest: W/5Ved7ovtu0WTxe3KA6xpNk93mNHc9G3QD3K4+PKd8=
+
+Name: assets/ghostlock/6.6.118-android15-8-gbf8cd367de7a-ab15314822-4k
+ .conf
+SHA-256-Digest: lmnv4muJf/iN9dBUHAezrdC3tcQDs9XCafThVY7QiIw=
+
+Name: assets/ghostlock/6.6.118-android15-8-gc44b714366cc-abogki5196506
+ 08-4k.conf
+SHA-256-Digest: gDme0yfYr5H2CoZKKi3hFwbp9Q9ufIGSMJBAL7PLAoo=
+
+Name: assets/ghostlock/6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k
+ .conf
+SHA-256-Digest: XNFEudWLv1rv2FkWiUpy8/eemdNtN5lr5BpMdD4zExo=
+
+Name: assets/ghostlock/6.6.118-android15-8-ge58033dc8ea6-abogki4980463
+ 32-4k.conf
+SHA-256-Digest: mzxAgN/uYZPbHxGfhCYXuEONftWoae63/otS5qna4ZQ=
+
+Name: assets/ghostlock/6.6.118-android15-8-gebdfad32d749-ab15099304-4k
+ .conf
+SHA-256-Digest: gYwSKJjxyjNdP1RdXh1n7HfS2QKA6C6xE2470yg7DI4=
+
+Name: assets/ghostlock/6.6.127-android15-8-gb947b5758b2a-ab15580855-4k
+ .conf
+SHA-256-Digest: GxxDQvAgZB6otyM3AXBzGHssoExzRCJdX1HFYQWuddc=
+
+Name: assets/ghostlock/6.6.30-android15-8-g24ffe62b0a0e-abogki38722972
+ 4-4k.conf
+SHA-256-Digest: tyQMltyXzbcGEb2fmtkwx8HNyi9LA7Ogt0QV5hg0oN8=
+
+Name: assets/ghostlock/6.6.30-android15-8-g54dcbfbef792-ab12368803-4k.
+ conf
+SHA-256-Digest: 19EfZGR2pItvsjY1eWu7HbY/ULnT5PvzkJMy/goRzxE=
+
+Name: assets/ghostlock/6.6.30-android15-8-g6b55ce738535-4k.conf
+SHA-256-Digest: 1R+jlZ1NaitK5nWEdPVQBMr/1E3nSOgj0/wGd4qu8M0=
+
+Name: assets/ghostlock/6.6.77-android15-8-g4a507830d890-ab13636293-4k.
+ conf
+SHA-256-Digest: h3paoABBEOiItKdaHGGq5wygpAUiU9aYWSjVYw7avk4=
+
+Name: assets/ghostlock/6.6.77-android15-8-g63ce7556864c-ab13994517-4k.
+ conf
+SHA-256-Digest: 8mqHXtjovXcjuvAmAVuW7C6FtJE7k/ZKG1RxbCw9mNc=
+
+Name: assets/ghostlock/6.6.77-android15-8-gca30f3b4bef6-abogki44097477
+ 1-4k.conf
+SHA-256-Digest: 4TL9IIOIZi96WjimRyR5tPtUd7IZL2R+huvreJjDN+c=
+
+Name: assets/ghostlock/6.6.89-android15-8-g0889fe95bb10-ab14402178-4k.
+ conf
+SHA-256-Digest: agCRKzCYbDmJOdZoNbi4/vAWiT7veVdPBQ/krYpTm1w=
+
+Name: assets/ghostlock/6.6.89-android15-8-g096cdb6ecefc-ab14358676-4k.
+ conf
+SHA-256-Digest: W0khGRLfAtRlyzDKhd6j07ALm0gIQaDpWYS+CbBx2i8=
+
+Name: assets/ghostlock/6.6.89-android15-8-g42db9ecb036b-ab14487600-4k.
+ conf
+SHA-256-Digest: k4C08fnwmV9VBKVD5EuwLTXlOkFIloqunjqgCLle8d8=
+
+Name: assets/ghostlock/6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k.
+ conf
+SHA-256-Digest: ZPs7avIKTiyGGAuapvg8iS+GgTz+sUR5rI6hj7M4wBw=
+
+Name: assets/ghostlock/6.6.89-android15-8-g7e1f3c083cc6-abogki46716759
+ 4-4k.conf
+SHA-256-Digest: 6v+NdEFlO+ecyYV2wmJWdqDHXjEVc/QTL10iiN5XtKo=
+
+Name: assets/ghostlock/6.6.89-android15-8-g8e4be6b47e40-ab14134548-4k.
+ conf
+SHA-256-Digest: aDChAptZD08/lctHYO8O0+3yaGRTAwsY2oKwc17iupY=
+
+Name: assets/ghostlock/6.6.89-android15-8-gb99b4586a3ee-ab13754593-4k.
+ conf
+SHA-256-Digest: gW8L3OkqDJC6Gc5EC1nL1I8qSIeeqfy1edvtP2QaesM=
+
+Name: assets/ghostlock/6.6.89-android15-8-gf4dc45704e54-abogki44605208
+ 3-4k.conf
+SHA-256-Digest: /W7DqJjk0yG3oXs3tPKqh3D+mKTd6DXv9VXNGEXDL6s=
+
+Name: assets/ghostlock/6.6.92-android15-8-g3637f4904cf5-ab13944661-4k.
+ conf
+SHA-256-Digest: YMoDGJrHLtRuB+LrxL+tH4egCnX7BIvfuHanpzBMDrM=
+
+Name: assets/ghostlock/credential-6x.conf
+SHA-256-Digest: eQAwUfE6jDloYtQPQzqyEvHeI+BckzTh7DT55+tUnhA=
+
+Name: assets/ghostlock/execution-select-stack.conf
+SHA-256-Digest: Zm7kiA5bhJtQplzNKvWKd7zJmI/6C8zqPF2w5x4RpMA=
+
+Name: assets/ghostlock/execution-tcp-zerocopy.conf
+SHA-256-Digest: Np0LudmQlp3vPodPVBCZFbPDHe8wWFRJYlKWCEKGLi0=
+
+Name: assets/ghostlock/execution-tuning.conf
+SHA-256-Digest: 58rQYg3/gmJtyV3InW9/Ebj7g3L95Kr0Zvz5ao5EY0c=
+
+Name: assets/ghostlock/index.conf
+SHA-256-Digest: YzJHjYgqh3upXKKZL8rA6+cEMtMH2KwRT7PG9owM8gc=
+
+Name: assets/ghostlock/kernelsnitch-6x.conf
+SHA-256-Digest: G+kYEMac3AZDhBUhXxDpAw9P1PpF31ByHwqKVpb2KuM=
+
+Name: assets/ghostlock/supported-devices.json
+SHA-256-Digest: CO4ksAPeOSHJACoN80Qaj3HdmX71SDlxJtK+p7ZBGfw=
+
+Name: assets/ksu_manager_gen2
+SHA-256-Digest: Cj5UMLLtm3Rre45mQTO2yRYMkKb/7Y2f2PlBhMlqM7E=
+
+Name: assets/liteweb/a/app.css
+SHA-256-Digest: FDdfs6MzFPc5lPawVAfNopiK+5Uya8ph7Yq19EUx08Q=
+
+Name: assets/liteweb/a/app.js
+SHA-256-Digest: RpXzV1QTAQR98QtRSSlP18B5qoxXS6Dgs97A7+b5dMw=
+
+Name: assets/liteweb/a/compat-input.js
+SHA-256-Digest: 2LpTXhsKkCL1PMYiGDF3jfvVRUNUfEs30Ev93/Qp7rU=
+
+Name: assets/liteweb/a/icons.svg
+SHA-256-Digest: ui33mB38MuHxoG5cBjCTo/N2tOu0brahEn6wEEPTetA=
+
+Name: assets/liteweb/a/licenses/Catppuccin-MIT.txt
+SHA-256-Digest: UA7aYUHQAeF/QAQVRdNnETQQ94F4qtZUQj6loreTLs4=
+
+Name: assets/liteweb/a/licenses/Dracula-MIT.txt
+SHA-256-Digest: zx+dTkmbKo9zC+EoJftIevh3CiaW2dZq/j7OPXvSD6A=
+
+Name: assets/liteweb/a/licenses/KernelSU-GPL-3.0.txt
+SHA-256-Digest: ANQ6Q/1plyxMpyuwsXOUDLSzCJrbLvauwp+iTsatjTE=
+
+Name: assets/liteweb/a/licenses/Lucide-ISC.txt
+SHA-256-Digest: pyqRPPlzTGaNdfXdxPE5fsmV1i5a1A2d9cmFBNLf+LQ=
+
+Name: assets/liteweb/a/licenses/Nord-MIT.txt
+SHA-256-Digest: kPWKqowjaA1e30LeBgtoIwnCWSyT4+ODgSyGDk/YpQw=
+
+Name: assets/liteweb/a/modbridge.js
+SHA-256-Digest: ssFklffISJOMoEZTPJXSH77JFCdyckPMs0C/yYvWlmM=
+
+Name: assets/liteweb/a/themes.css
+SHA-256-Digest: 0G2i57M0J4YD3wE1GC1pcW1gHOP4fqyV7QIKr72TpaQ=
+
+Name: assets/liteweb/index.html
+SHA-256-Digest: afUSxy2M9X/TQiCQwfjhc3O3tjvYDqr6XdAarxlmR20=
+
+Name: assets/main.jar
+SHA-256-Digest: euZBzPBzfJWp/7lIBjfAF9xehlxnqMhI1foDG2K+WeM=
+
+Name: assets/maplesu-93260/payload/cred_bootstrap
+SHA-256-Digest: PQD4Wp/vZJVs5NcsJCBvDvMxjN1Vd1pQtZRI58P1l54=
+
+Name: assets/maplesu-93260/payload/kallsyms_6.12.58.bin
+SHA-256-Digest: PD8SaaL+VX+LnnDYHDHI4jgBT6Pt3ejxa5Ctv95c2Lc=
+
+Name: assets/maplesu-93260/payload/kprobe_trigger.bin
+SHA-256-Digest: DIvNTcJgg+Uh7JiJ8TVSrCOmPV9t2RL1840dvBVUrf0=
+
+Name: assets/maplesu-93260/payload/root_dispatcher.sh
+SHA-256-Digest: Z9rKHjvVE1jgjmzNP4rOJ/I1UX3HCx4rr8eHDB2YRIU=
+
+Name: assets/maplesu-93260/plant/plant-61223
+SHA-256-Digest: zRPDXwkkMLLUuiSlr+XfNBVyZpH78y6/+HE5JpCkWc0=
+
+Name: assets/maplesu-93260/plant/plant-61238
+SHA-256-Digest: Oc7y9EfBrVKkcruLfof19b1xr5SQh4cDfP1rThlIqLs=
+
+Name: assets/maplesu-93260/plant/plant-61258
+SHA-256-Digest: naOIv/v8hSJBrfCkh0uB9NYKqU9Na+vQuWp7A5WdZ7w=
+
+Name: assets/maplesu-93260/plant/plant-61269
+SHA-256-Digest: BVM3Aiz/+wzp+U5uZCcsg8WAkrzuW7yNkTv7h9fvI3U=
+
+Name: assets/maplesu-93260/plant/plant-61821
+SHA-256-Digest: Knk3R1kBE6ThqNXS9CnLmOcGRlUZbb9Jk3egeIgSHeM=
+
+Name: assets/maplesu-93260/plant/plant-66118
+SHA-256-Digest: y+TMtbxfBSuw+a/QV2r8OJF3NzhqU9UU6HVH/XjRvzM=
+
+Name: assets/maplesu-93260/plant/plant-66127
+SHA-256-Digest: O9VFEwjNWTOmGQRc61ctFI+eXQlsNN5lJaendansDa4=
+
+Name: assets/maplesu-jailbreak-artifacts.json
+SHA-256-Digest: N6uH8eZb0qy2agLXLFDJ9YYpQtfJSguXjxBGsTaIBrE=
+
+Name: assets/maplesu-policy-hook.json
+SHA-256-Digest: kx9iemegnbZLRWcjCLjbyIHsqibLyqQR9A1lerkdrQk=
+
+Name: assets/maplesu-su-socket.rule
+SHA-256-Digest: kJvUc8+H4WmtB7R/oockI/AvcMSATT6F0tUSm7O+qAI=
+
+Name: assets/maplesu/advisors/avatars/66um1.jpg
+SHA-256-Digest: w9x45gzOg6/EkWQvxA75lbDPUjS+fJUtqXel4mZCgQc=
+
+Name: assets/maplesu/advisors/avatars/7kimimasy.jpg
+SHA-256-Digest: EHUWBJt6kAEiYXmOPOOSN/X8i0ijJNccgrV8EKXtfxI=
+
+Name: assets/maplesu/advisors/avatars/canghai.jpg
+SHA-256-Digest: QKnCz+5ETSPhDuJdbHlNugAgYhgntewjHleLcO5dDek=
+
+Name: assets/maplesu/advisors/avatars/guaiwo.jpg
+SHA-256-Digest: BAF3nZOaJ458C+pK3JAsv/Eld4vzEpEpB9ViEcpjYck=
+
+Name: assets/maplesu/advisors/avatars/haohao.jpg
+SHA-256-Digest: aEoRrxPeH4Kz++2KcC8J0JPudx9JyM4f3KXeURWWWHg=
+
+Name: assets/maplesu/advisors/avatars/jianhua114514.jpg
+SHA-256-Digest: LjKpJpQ6JW+ec+TgaLy5ObtpOE2pCCbVibY0UEPAm0I=
+
+Name: assets/maplesu/advisors/avatars/limy.jpg
+SHA-256-Digest: welk31wgLToGX19K5G4lRhIycEtpB85P/dshasuwntQ=
+
+Name: assets/maplesu/advisors/avatars/lindong.jpg
+SHA-256-Digest: 5eo/DcCbR6R6pjujJV4Ebmq/1Dp0N3B7KyocfI5xOz8=
+
+Name: assets/maplesu/advisors/avatars/linleyu.jpg
+SHA-256-Digest: 4l+MLEO/GlvIaXwGExtshZICJBY7h3sHQedNKF72m+U=
+
+Name: assets/maplesu/advisors/avatars/mapleautumn.jpg
+SHA-256-Digest: jdyvnazuYP68Ie136IFRE9WbTPIZquxMwPHr6rb15QI=
+
+Name: assets/maplesu/advisors/avatars/mune.jpg
+SHA-256-Digest: IaLe8OZgvqrFwcqgAEXR1w5R4rULHMTclcD2kD/5L+c=
+
+Name: assets/maplesu/advisors/avatars/naiba.jpg
+SHA-256-Digest: RFqZCFjJJ7ewWQVng6cFw31zWDMXL2ka/TT9xlG9AtI=
+
+Name: assets/maplesu/advisors/avatars/qianmo.jpg
+SHA-256-Digest: T6Ux8sDA5WXB3oNSG+3QybHWTEcyEyadbWD8Aoct2Ek=
+
+Name: assets/maplesu/advisors/avatars/qingmingnbi.jpg
+SHA-256-Digest: +5tTFCJJjT0TsS2ByOIFYr7EdtV2IM98EKaVnAetolg=
+
+Name: assets/maplesu/advisors/avatars/shao.jpg
+SHA-256-Digest: fkhQOvcJo7sxJcM3H5ocD2Gidcybv+nlm9E9cujdzAI=
+
+Name: assets/maplesu/advisors/avatars/suancaiyu.jpg
+SHA-256-Digest: 2jyTiPq6lSoZzYQW1QC7KjDw5LCylURPBbPDtnstT3A=
+
+Name: assets/maplesu/advisors/avatars/suyucifeng.jpg
+SHA-256-Digest: QwOMFjtpu1H0VW85W55jJcpg5pLB/RDwjEK35GCGLC0=
+
+Name: assets/maplesu/advisors/avatars/wanfeng.jpg
+SHA-256-Digest: OLzjgd+n/LnaQj8KC+hYkD3YIx19HUUti+CGHHvR8OI=
+
+Name: assets/maplesu/advisors/avatars/xiaofeng.jpg
+SHA-256-Digest: Zdd0jchLEbi/T2yG8wLZW75OiMIRpCAswlJtkIAdiJo=
+
+Name: assets/maplesu/advisors/avatars/xiaojiu.jpg
+SHA-256-Digest: EogrAciWebsL9meJCslx9Pfl9o5z4mONotrJ3LD7uIE=
+
+Name: assets/maplesu/advisors/avatars/yiwendamao.jpg
+SHA-256-Digest: LrBPzbontT7fn0WKWyHtE3nXbIp2SPUqNZgo3qJPVV8=
+
+Name: assets/maplesu/advisors/avatars/zuozuoyu.jpg
+SHA-256-Digest: vJFASaEAnVtEc+OW1Pj3Batb553Igogd6zYdRCO3EUc=
+
+Name: assets/maplesu/advisors/members.json
+SHA-256-Digest: AnSWKnX61yjC2qYadY+bEZYYBAQ4PlygXaIroGj4XQc=
+
+Name: assets/maplesu/avb/NOTICE
+SHA-256-Digest: bAgTK/U+OJDzWt4mjcjyHB5+13aJq1JxfxtcMN7x4zw=
+
+Name: assets/maplesu/avb/testkey_rsa2048.pem
+SHA-256-Digest: tpFbhopQGvS9S3aEUErna0CCkP8I7BTsAqH4NSlgVlc=
+
+Name: assets/maplesu/avb/testkey_rsa4096.pem
+SHA-256-Digest: jbLVa/R5wxu4PybDBCOcNRtc5x/fYPf1qHM4oyyKvjY=
+
+Name: assets/maplesu/ir/6.6.66-android15-8-g29d86c5fc9dd-abogki4288898
+ 75-4k.ir.spec
+SHA-256-Digest: x/KAqlYE1vvszKhaoXEwX4MwM/N05YV5za2uUGrbvoY=
+
+Name: assets/maplesu/ir/6.6.89-android15-8-g7e1f3c083cc6-abogki4671675
+ 94-4k.ir.spec
+SHA-256-Digest: Nwn1a1DKPz8Xav8LBp7x8SZhym4XWVRGkYBPHM2qUqI=
+
+Name: assets/maplesu/ir/maplesu_ir-canary.ko
+SHA-256-Digest: ata1tw2lsZuU6r1ExdclwqoVpPuEvEFVxE4F6HtbeRc=
+
+Name: assets/maplesu/ir/maplesu_ir.ko
+SHA-256-Digest: VFEVy12igowx8FnKtSlr0ROYBQ5POr/eINqdij0OTo4=
+
+Name: assets/maplesu/l3/android12-5.10/maplesu_l3.ko
+SHA-256-Digest: F6oLa968Vl5HioQBu+BLery3LK3eSTvZq1Td3fuQbis=
+
+Name: assets/maplesu/l3/android13-5.15/maplesu_l3.ko
+SHA-256-Digest: Hhl0RNuDVkti30qSC6T3PNDUylthsKrLEtD4hz7mjHQ=
+
+Name: assets/maplesu/l3/android14-6.1/maplesu_l3.ko
+SHA-256-Digest: 47TTBpJGprCg0hNHxiyg3jHq+Vy075GbHYIufds7nIs=
+
+Name: assets/maplesu/l3/android15-6.6/maplesu_l3.ko
+SHA-256-Digest: hU2gVVdnhK/wpbQ5QOWUoogQOLq7/WaY3YQSaOsQOFM=
+
+Name: assets/maplesu/l3/android16-6.12/maplesu_l3.ko
+SHA-256-Digest: XUcH2xQaG56bcUOba+UrkL+Zaluy4qprR8JHdhCiku4=
+
+Name: assets/maplesu/l3/android17-6.18/maplesu_l3.ko
+SHA-256-Digest: e3qZcnvJbzTRMykwhuzJvLaonU2unJzzQeKeOZUXObE=
+
+Name: assets/maplesu/l3/maplesu_l3.ko
+SHA-256-Digest: TeYK7eqGOrnNZQWBrlrUgjqmKx3pFpt1wtq6zzNZ+To=
+
+Name: assets/maplesu/modules/boot.sh
+SHA-256-Digest: wbB/ssPZsV5AFcca1swjQlmUH8l6FPTWlk1vuEfze6w=
+
+Name: assets/maplesu/modules/cleanup.sh
+SHA-256-Digest: D62jrYnOJCkGYcJWwAtQBRStyn+wTgpMIE8Bwij9zxk=
+
+Name: assets/maplesu/modules/legacy-install.sh
+SHA-256-Digest: NAl6viVjq8SySpRQFYsVaoSVAwS0IRvQIIjbp+iQnws=
+
+Name: assets/maplesu/modules/mount.sh
+SHA-256-Digest: +OITK3qg84WwRWLKWKtgeP0o0oaU0hEdHPeBw5J7qz4=
+
+Name: assets/maplesu/modules/run.sh
+SHA-256-Digest: USShUoIu//w3RLS/G1y+TCbqOh4SBnqEvYjLg9++11c=
+
+Name: assets/maplesu/modules/runner.sh
+SHA-256-Digest: qGAcWhynIpnJdERylXo0yy6z0en8Ic61uP5Y0xvIyjY=
+
+Name: assets/maplesu/modules/sepolicy.sh
+SHA-256-Digest: nv+4kRMWBkKkE8BtixlPunnIq9Dt+zEzSCOMn0DFF68=
+
+Name: assets/maplesu/modules/ui-print.sh
+SHA-256-Digest: iShXIbkLf/EbhTVwxuuL5Wi7oCYR7olJgBAsKm6jfos=
+
+Name: assets/maplesu/policy-hook/2c5cbae8a262025cafc6a8318c7e8e2677b44
+ 990.ko
+SHA-256-Digest: JcRkLVsvi8k5CYiznZezxtkUb24EN8M9O2G6M/6FN3Q=
+
+Name: assets/maplesu/policy-hook/b9991b90faeb15a9305fd19c707e70b9c3010
+ 58a.ko
+SHA-256-Digest: RVx0HBDeNw9pmR8hlctua0vm9YolfTxItufkpVCR5wM=
+
+Name: assets/maplesu/policy-hook/dd2cf7af96b056206a703b1de7bbe4bc5fd43
+ e0d.ko
+SHA-256-Digest: LJjg3dDaI84PJFJhXNboo63PbtcpeGzUwd5V0PwdrU0=
+
+Name: assets/maplesu/root/maplesu_root.ko
+SHA-256-Digest: +R4gH+sigLB+c3lIxnWPFgPaGOroeObPHER08d0IDFE=
+
+Name: assets/ultra-init-bridge/catalog-kmi.json
+SHA-256-Digest: pl47cpaQrB7GSYu375gxpIE5kOipVXmDeiBVtbfKSvs=
+
+Name: assets/ultra-init-bridge/components/058f0b233988e69df7ca4996ee95
+ d7dd5979336fe2fd625acf5bb4c46c37f2b6/BUNDLE-SOURCES.json
+SHA-256-Digest: Us7TyFq8+yk4Pqo4YX/jG2MmQ1s47z5ezKhxkoe+RnI=
+
+Name: assets/ultra-init-bridge/components/058f0b233988e69df7ca4996ee95
+ d7dd5979336fe2fd625acf5bb4c46c37f2b6/COMPONENT-PROOF.json
+SHA-256-Digest: /Zf0egwLcICIg4+Nex8UnmpTA88uk9eft0HGOdXRkC0=
+
+Name: assets/ultra-init-bridge/components/058f0b233988e69df7ca4996ee95
+ d7dd5979336fe2fd625acf5bb4c46c37f2b6/bridge.ko
+SHA-256-Digest: BH2RiDCuNtR6M5C6Qa7jqdmIcFPvcY0PqS7ZxPLtiiI=
+
+Name: assets/ultra-init-bridge/components/058f0b233988e69df7ca4996ee95
+ d7dd5979336fe2fd625acf5bb4c46c37f2b6/manifest.json
+SHA-256-Digest: y/w3SlcrlPIeC+o+YgWn2fgoLIsMlX7Y/nGWosz4dkM=
+
+Name: assets/ultra-init-bridge/components/058f0b233988e69df7ca4996ee95
+ d7dd5979336fe2fd625acf5bb4c46c37f2b6/ultra-init
+SHA-256-Digest: NYOCwC13bfwM7xknxr0LrzLp1/AbZ88BBIKbtl949k0=
+
+Name: assets/ultra-init-bridge/components/18b4cb8274bf80877a13f79f7d3a
+ 232a6596e6527b270b3f65588e6c3cd3925e/BUNDLE-SOURCES.json
+SHA-256-Digest: Nwvf9APUIHziLSS1RE0ijUOlAQcLyhQ2ptkI2+XNujk=
+
+Name: assets/ultra-init-bridge/components/18b4cb8274bf80877a13f79f7d3a
+ 232a6596e6527b270b3f65588e6c3cd3925e/COMPONENT-PROOF.json
+SHA-256-Digest: oPfo93CXD0cKjV5N6bgVmx5Mj6IeeZWQJyC08Gcq5Tk=
+
+Name: assets/ultra-init-bridge/components/18b4cb8274bf80877a13f79f7d3a
+ 232a6596e6527b270b3f65588e6c3cd3925e/bridge.ko
+SHA-256-Digest: pvbI0HWE+ZISxAYlM1xiF6Fu1yQ6YYjSn2Pf3OGb8MY=
+
+Name: assets/ultra-init-bridge/components/18b4cb8274bf80877a13f79f7d3a
+ 232a6596e6527b270b3f65588e6c3cd3925e/manifest.json
+SHA-256-Digest: NHqVZ37zdVyaaUTw7R2gvXVFXXHiuhRhXq4qmP21Y4Y=
+
+Name: assets/ultra-init-bridge/components/18b4cb8274bf80877a13f79f7d3a
+ 232a6596e6527b270b3f65588e6c3cd3925e/ultra-init
+SHA-256-Digest: CGBvrIY9jAhnQc7UDa1W4v39ljhhd3uQQBkSgVuFMQo=
+
+Name: assets/ultra-init-bridge/components/48b30a8087437a5db6832243a38f
+ 37b9aa4e8f3b683ab53ca7fb72aca7e006c2/BUNDLE-SOURCES.json
+SHA-256-Digest: ODcLRsumra7zblbj2FI9v4njfOoLVvUx4I85KZI97yw=
+
+Name: assets/ultra-init-bridge/components/48b30a8087437a5db6832243a38f
+ 37b9aa4e8f3b683ab53ca7fb72aca7e006c2/COMPONENT-PROOF.json
+SHA-256-Digest: NTUXXDYvfN0s7YMXjlXbUvcIo7EPa7egNZ/X/9PmEkw=
+
+Name: assets/ultra-init-bridge/components/48b30a8087437a5db6832243a38f
+ 37b9aa4e8f3b683ab53ca7fb72aca7e006c2/bridge.ko
+SHA-256-Digest: hSubYQV/lXp4ChMAb91DCKaj9zyMKs824tKJKsEQPy8=
+
+Name: assets/ultra-init-bridge/components/48b30a8087437a5db6832243a38f
+ 37b9aa4e8f3b683ab53ca7fb72aca7e006c2/manifest.json
+SHA-256-Digest: 8PeFWB8/38m6WIYVvVVuZ2ztQeWlt4NgpXxvnRz7hdY=
+
+Name: assets/ultra-init-bridge/components/48b30a8087437a5db6832243a38f
+ 37b9aa4e8f3b683ab53ca7fb72aca7e006c2/ultra-init
+SHA-256-Digest: XekTzK62en5F+9hZxbIcKAcFBUgPG8nqK5OlZa2Uf1Q=
+
+Name: assets/ultra-init-bridge/components/9585e22ef0869fbbb17245f61495
+ 22c8b98047838f4a348575b3a4e7c29c4b13/BUNDLE-SOURCES.json
+SHA-256-Digest: IqvB5249jQUA7veYBR2pYlUTXdX6uSNIjjmtEQqgWrI=
+
+Name: assets/ultra-init-bridge/components/9585e22ef0869fbbb17245f61495
+ 22c8b98047838f4a348575b3a4e7c29c4b13/COMPONENT-PROOF.json
+SHA-256-Digest: yCgqvXzmQvGiQ3YxjQ0VRz0B/OGxvrd0rMLQTENZOUc=
+
+Name: assets/ultra-init-bridge/components/9585e22ef0869fbbb17245f61495
+ 22c8b98047838f4a348575b3a4e7c29c4b13/bridge.ko
+SHA-256-Digest: XWwMsmgLuZ91YnuML6JtAU8FOmvpJEv90mzeQCWNqt0=
+
+Name: assets/ultra-init-bridge/components/9585e22ef0869fbbb17245f61495
+ 22c8b98047838f4a348575b3a4e7c29c4b13/manifest.json
+SHA-256-Digest: rEa427gbWh2ouZhe2ObRPF80uiRNAqIMRJOpnhPTKFc=
+
+Name: assets/ultra-init-bridge/components/9585e22ef0869fbbb17245f61495
+ 22c8b98047838f4a348575b3a4e7c29c4b13/ultra-init
+SHA-256-Digest: XvSb77U2KXC4dkbwTQ29CB44i8g/lsHtM4b8iQHUxX8=
+
+Name: assets/ultra-init-bridge/components/b34bc407cbb5d0e9026e46c81ca0
+ f52b95255c22909de45d00c3237d73c0f93a/BUNDLE-SOURCES.json
+SHA-256-Digest: 8p3GcpyJtVa4qXduKjzXq77sMMa0QSaJO1d6qyAs4s4=
+
+Name: assets/ultra-init-bridge/components/b34bc407cbb5d0e9026e46c81ca0
+ f52b95255c22909de45d00c3237d73c0f93a/COMPONENT-PROOF.json
+SHA-256-Digest: pRyxXBDD0XYXmTbCdZYhJqEPj5CxEVnCVirYfrxWV0A=
+
+Name: assets/ultra-init-bridge/components/b34bc407cbb5d0e9026e46c81ca0
+ f52b95255c22909de45d00c3237d73c0f93a/bridge.ko
+SHA-256-Digest: G8AbfH0REZojC9PBEaR2+b56Rm+wTbQjFMWtZ4CynbE=
+
+Name: assets/ultra-init-bridge/components/b34bc407cbb5d0e9026e46c81ca0
+ f52b95255c22909de45d00c3237d73c0f93a/manifest.json
+SHA-256-Digest: ULtYoWT79xK7kOcBqy3uIpX8QVHWZwyRy6yZrLv4Blk=
+
+Name: assets/ultra-init-bridge/components/b34bc407cbb5d0e9026e46c81ca0
+ f52b95255c22909de45d00c3237d73c0f93a/ultra-init
+SHA-256-Digest: 1DaUsNLELPllyLkrURqdBtDYCapKmQp1qKIDNleNKLs=
+
+Name: assets/ultra-init-bridge/components/d3ee66133771604097d4fae33c4e
+ 34c897f9b45552c28836d914752981370f83/BUNDLE-SOURCES.json
+SHA-256-Digest: otlrRcHeP+j/du5aPdTqjVWmNr9nBv6skLFAgt9Rcfg=
+
+Name: assets/ultra-init-bridge/components/d3ee66133771604097d4fae33c4e
+ 34c897f9b45552c28836d914752981370f83/COMPONENT-PROOF.json
+SHA-256-Digest: CmbLj/uocITD8RmtQgH85eare8G6hlBZX9Kw5d3RGkQ=
+
+Name: assets/ultra-init-bridge/components/d3ee66133771604097d4fae33c4e
+ 34c897f9b45552c28836d914752981370f83/bridge.ko
+SHA-256-Digest: jfGxlwHjt/rOAyAL+dDxz2zoRZJCEjTt44JjGYGTiDA=
+
+Name: assets/ultra-init-bridge/components/d3ee66133771604097d4fae33c4e
+ 34c897f9b45552c28836d914752981370f83/manifest.json
+SHA-256-Digest: tliikVEWXEtjwNEXYCq/2HIu3dADDWG4z6L0Vx+x3Cw=
+
+Name: assets/ultra-init-bridge/components/d3ee66133771604097d4fae33c4e
+ 34c897f9b45552c28836d914752981370f83/ultra-init
+SHA-256-Digest: FFqlAhD2385fhJL8TB3znP2IkhMqCXNjN9MOyiyYa3A=
+
+Name: assets/ultra-kernels/k21-ultra-6.6.89.spec
+SHA-256-Digest: CEvVRznaRJA5UD6M86TkPL40DZbGBq3abDvfFnAqMYY=
+
+Name: assets/ultra-kernels/k22-ultra-6.6.89.spec
+SHA-256-Digest: gST1tQ+SqpexR6/Z8dU9fZPSEzi1uTl9x+hJewkPOQ8=
+
+Name: assets/ultra-kernels/manifest.json
+SHA-256-Digest: SxEXEorKaIDHSSBxXSLPO1lyMetrJKzR4DaFWPdPR2o=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/k21-ultra-6.6.89.spec
+SHA-256-Digest: /dgBecoO9yJZC+woA+uLtNuMJeyZtzjP1Ij+f91nXO4=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/k22-ultra-6.6.89.spec
+SHA-256-Digest: rEpvjEBVYPZmrNqjmFjDXbWa+QxGWm9WCFM1c1O/Z9s=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/manifest.json
+SHA-256-Digest: l/q/aLQ2K3sWsc7tfJTrijtxDRRxGjsBFt2luKGBB2k=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: ZO9QBbJsTC3nmH3Qp8p8RS/Ih8Dm0fooYqQt06gd1Gk=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: mjXUYoyAVZX6W56mT924MVFrk7denas2G/PnHxpPjOY=
+
+Name: assets/ultra-kernels/recovery/ic-iallu/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: 45jQoxS1Dn0NFVGMxAgy9B1nNmpAtNVzqfVGh8ezNDY=
+
+Name: assets/ultra-kernels/recovery/k21-ultra-6.6.89.spec
+SHA-256-Digest: PU2iMhbuXEOE9ShZ+/eRWesMegCg13Eul/WyoAZTxSo=
+
+Name: assets/ultra-kernels/recovery/k22-ultra-6.6.89.spec
+SHA-256-Digest: B/aro3mxr2vCXB3AEKNFh4uqJ3f4fWBGwgQmc/aHFJw=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/065190241d93cee358
+ 5c22ab473f4bef1b28df406c175d03bb39aeaae10afe34.bin
+SHA-256-Digest: P8LVrXofKlAudVRBIDArpUOF40IqFtOiVOZ4bBIcUV8=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/065190241d93cee358
+ 5c22ab473f4bef1b28df406c175d03bb39aeaae10afe34.json
+SHA-256-Digest: ej/JYOOiahos9bWlBvAsH+4GC3ZGITWWtAK95XK0npg=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/529d6e612c18209178
+ 7b1a963d180a2d592c713200f4197af8b5161f4e0f3ac6.bin
+SHA-256-Digest: q68OOLr7j18sgDcMFe5dbgpiMUMIiAkjwvooMogI8+o=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/529d6e612c18209178
+ 7b1a963d180a2d592c713200f4197af8b5161f4e0f3ac6.json
+SHA-256-Digest: uCGTtl4+I5HNp/Dvv0XPP8ggw9u1Ke9KqVajfdJWrB0=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/6fe408ccae579af6a0
+ 71c0a28492b1708e2374403390259c23e0d2db3b7fc37b.bin
+SHA-256-Digest: m65RDYa+XmmlqYOBRKYitdnlfTUXsyb1py/qqNEZYwY=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/6fe408ccae579af6a0
+ 71c0a28492b1708e2374403390259c23e0d2db3b7fc37b.json
+SHA-256-Digest: V9sUkcxrbY+9UFDDovuz8Q+aZIBzr5NFMb/aJfQNohg=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/7a78d504d95c576874
+ 4fd264de862fc0166e2f2235d99d5d76ae2a13534e85e7.bin
+SHA-256-Digest: ijhmO8m9XqeLVzZ2glbK9VnW9ylYbRkqAlVQFJ5IBmM=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/7a78d504d95c576874
+ 4fd264de862fc0166e2f2235d99d5d76ae2a13534e85e7.json
+SHA-256-Digest: DJ086gvEAyYNrsQMiHbl/MNaKs4V8GSrrfTiOsApans=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/8bb9c45c0b2ff3d84f
+ 35d8c84624bca6e7d08288c0b99728370eb4c6749ee8ae.bin
+SHA-256-Digest: iekDUO3qYr8BQIhdNGSjl7jETJodR4PsTEfPGuJ1MXM=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/8bb9c45c0b2ff3d84f
+ 35d8c84624bca6e7d08288c0b99728370eb4c6749ee8ae.json
+SHA-256-Digest: 3+LPhzDfJLCxnGgHUePPk/tKtCduCCjDmAqDEK4mL9s=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/9ee6d3759f50db6d96
+ 869aea88e5b79d8fe6cc5608df6bf93bd7dcc7bc838d7c.bin
+SHA-256-Digest: Cp73LID1FKudE4hgbROFx8IGZmxvERZoC8awwO73ecA=
+
+Name: assets/ultra-kernels/recovery/kernel-inverses/9ee6d3759f50db6d96
+ 869aea88e5b79d8fe6cc5608df6bf93bd7dcc7bc838d7c.json
+SHA-256-Digest: bUDJyRJse63/iPO52mUjtGGP37EStRewIj2YR+RQWbU=
+
+Name: assets/ultra-kernels/recovery/manifest.json
+SHA-256-Digest: Vc2TGmdeT3ZG87EQMKfHFeqP5nFPHquojCMfO3ZQRt8=
+
+Name: assets/ultra-kernels/recovery/pac-entry-legacy/k21-ultra-6.6.89.
+ spec
+SHA-256-Digest: PG9ZduXCXrcJ3k2hNjkiwR+DOh68agfKKpNJbG84pho=
+
+Name: assets/ultra-kernels/recovery/pac-entry-legacy/k22-ultra-6.6.89.
+ spec
+SHA-256-Digest: swsdk6oDTtQGlp7fwzNSyR/SeRIltm9lt/ONBZ1tB/c=
+
+Name: assets/ultra-kernels/recovery/pac-entry-legacy/manifest.json
+SHA-256-Digest: xWW64mrjbuE/ZEaymsjMfdVTOqjUfxmffekjKxSH02I=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/k21-ultra-6.6.89.sp
+ ec
+SHA-256-Digest: F1CqNLmQ84Y3kwcK5HttztRkRJjW9KkEmu3uxW8zYBk=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/k22-ultra-6.6.89.sp
+ ec
+SHA-256-Digest: bp8athQcrkzOozQ/iucYVS8xy2oRiUbA1nGc4ywrbkM=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/manifest.json
+SHA-256-Digest: 1bUEKMbBfi9HTq5nvUazM+iOfVD+zvlswiFAJOM2lPw=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/releases/6.6.89-and
+ roid15-8-g7e1f3c083cc6-abogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: jmNLKr8uWZ/dfZXyO1WRSytztJYWYV2SEvwxasfpqbA=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/releases/6.6.89-and
+ roid15-8-g7e1f3c083cc6-abogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: CHIrlKL8rCXbbp2eqVxK8Ef6ZWP6cUgqsDnldhJCtAI=
+
+Name: assets/ultra-kernels/recovery/pre-range-tlbi/releases/6.6.89-and
+ roid15-8-g7e1f3c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: KS6yUK25zCBAZexwvs9e1iRkc252iKlCvRuyHk+Wlfw=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/k21-ultra-6.6.89
+ .spec
+SHA-256-Digest: LUuMfNwvcHFKbcpt843gSNn1y8kEKjlz/2HBk63q3x0=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/k22-ultra-6.6.89
+ .spec
+SHA-256-Digest: JZkSOSPHQvkoUPGVoOe+IAaazMFS/AvkQq/OdiI7sjc=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/manifest.json
+SHA-256-Digest: BT9qAhjMDo6lsntgad+yH8Zdsbq1Iu/MyvSEZq8ZLpQ=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/releases/6.6.89-
+ android15-8-g7e1f3c083cc6-abogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: 9I8HzKBshsr8CXMO3lA2i5zYnHANH3g4mWfdASKVOhc=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/releases/6.6.89-
+ android15-8-g7e1f3c083cc6-abogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: 5SZWLWXPbMAPpB3njKag0lHJTg60ySYIl6lNPQUFilQ=
+
+Name: assets/ultra-kernels/recovery/pre-tail-stub-180/releases/6.6.89-
+ android15-8-g7e1f3c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: lQ0B9tN4TWfHS70LvDb8i0+rpTBczxdy+iArXRGyzN8=
+
+Name: assets/ultra-kernels/recovery/previous/k21-ultra-6.6.89.spec
+SHA-256-Digest: OnZuXyrB163wYzC2lAxj4LGRdP5cXOkdTuOfFmNbiLM=
+
+Name: assets/ultra-kernels/recovery/previous/k22-ultra-6.6.89.spec
+SHA-256-Digest: Q4KJRhICARwcq7odEpooCxV6iMuuvW7WStYOb0BpizA=
+
+Name: assets/ultra-kernels/recovery/previous/manifest.json
+SHA-256-Digest: TLpKzM3x5jXLgeuk0pJHaWGPpuZ9iQ3GYHYJVKHCkTQ=
+
+Name: assets/ultra-kernels/recovery/previous/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: dQmYUj6jcrKaAAfhb0nAcwurYLulpRyxmgkOvYuINYU=
+
+Name: assets/ultra-kernels/recovery/previous/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: MUlC395T7GeU90V3hnCb3fX0D6J4ySeGZWZJxGKmhAQ=
+
+Name: assets/ultra-kernels/recovery/previous/releases/6.6.89-android15
+ -8-g7e1f3c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: t/a/uMs7K2E2a9OKX3e8IWI2tlpq8Uewc9k35f80FJU=
+
+Name: assets/ultra-kernels/recovery/releases/6.6.89-android15-8-g7e1f3
+ c083cc6-abogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: +Jfm7t5i1X3NikIzEcpoNo8Qlgz8DIUiLTlcpxYVWSs=
+
+Name: assets/ultra-kernels/recovery/releases/6.6.89-android15-8-g7e1f3
+ c083cc6-abogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: hnptbjQBsacvFMtRiacHcwrsj+KX3ir2OaBmE1KstVE=
+
+Name: assets/ultra-kernels/recovery/releases/6.6.89-android15-8-g7e1f3
+ c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: 9DXvdpR6fFADcZYPDbpvCxK+zAq1+fcZJZMp3LmvqvU=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/k21-ultr
+ a-6.6.89.spec
+SHA-256-Digest: +nos1FVRSIHFGwlhG1bk2gsK0+2fLqx+s+czkXIG3KY=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/k22-ultr
+ a-6.6.89.spec
+SHA-256-Digest: s3Es5J17H0/CITJGjnLwg9utu5LxtXQp3F6qNc0ueGw=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/manifest
+ .json
+SHA-256-Digest: eij1UujYtgb+TZwg7XLp+Q6H/KWAYc4ijHs4G3iD7XI=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/releases
+ /6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k/k21-ultra-6.6.89
+ .spec
+SHA-256-Digest: GSoK7zvImdZd0XJuGycZfEYQtGSIAzFerX7K/BI+Ybk=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/releases
+ /6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k/k22-ultra-6.6.89
+ .spec
+SHA-256-Digest: XEUDFMr71yY//f/hbMHP4J+hcEoCA2pfIVtCtTzhxEc=
+
+Name: assets/ultra-kernels/recovery/transport-boundary-legacy/releases
+ /6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k/meta.json
+SHA-256-Digest: gV5DTOYvx0hEj40glh8J3A8ag95Q81//07vGWraF5V4=
+
+Name: assets/ultra-kernels/releases/6.6.89-android15-8-g7e1f3c083cc6-a
+ bogki467167594-4k/k21-ultra-6.6.89.spec
+SHA-256-Digest: xd25MLstlD/vSIMfs3bYMzaPdmPjgQ6SE14Z+k2Aw7Q=
+
+Name: assets/ultra-kernels/releases/6.6.89-android15-8-g7e1f3c083cc6-a
+ bogki467167594-4k/k22-ultra-6.6.89.spec
+SHA-256-Digest: zsCLjywyU1+fsIg5aEr8NXRM6OAWfA2hG4WUB0Uc+ZA=
+
+Name: assets/ultra-kernels/releases/6.6.89-android15-8-g7e1f3c083cc6-a
+ bogki467167594-4k/meta.json
+SHA-256-Digest: JPxcQF3NpY1QrQ/Av6oYgWOwaPi64aZGMiyRvao381U=
+
+Name: assets/ultra-manager-claim/android14-6.1/bootstrap.bin
+SHA-256-Digest: dDOBl+IRndLPDLqpDg/RxQhRkC9jQjJEFadQWUzS6uQ=
+
+Name: assets/ultra-manager-claim/android14-6.1/claim.so
+SHA-256-Digest: WuNi+hHNVHfCwtmjyHOWxren7v4GNKhdF2urQ4g3/Kw=
+
+Name: assets/ultra-manager-claim/android14-6.1/metadata-000.json.xz.pa
+ rt
+SHA-256-Digest: lH0nTq8mxcMPFbTP06lSMUz7uVNLKMomCy+l13q4Ocs=
+
+Name: assets/ultra-manager-claim/android15-6.6/bootstrap.bin
+SHA-256-Digest: XOq5u2MqqpcxlbmsJLsZjYg8Duac5bmO95DmoxqtC1w=
+
+Name: assets/ultra-manager-claim/android15-6.6/claim.so
+SHA-256-Digest: zxYgL+NDSWSHlWRwPzZKBpGYhEulzZSsgxTPNv2T1ME=
+
+Name: assets/ultra-manager-claim/android15-6.6/metadata-000.json.xz.pa
+ rt
+SHA-256-Digest: rZTeXlcUyBBY0GFpgBrWM3rAaTvL6E5FwwWFFJcvpAI=
+
+Name: assets/ultra-manager-claim/android16-6.12/bootstrap.bin
+SHA-256-Digest: bG49FLuYcENfoc5133NzdYrJjghPnQfT0mh7gVJbJhQ=
+
+Name: assets/ultra-manager-claim/android16-6.12/claim.so
+SHA-256-Digest: hIuAMYy35eIP0Ku44kfGJ2HD8kq2GsvonNLqed91m7A=
+
+Name: assets/ultra-manager-claim/android16-6.12/metadata-000.json.xz.p
+ art
+SHA-256-Digest: 9XU8U25RDxgHYYNE5+V6gNJn4Hvob1PGd3KKHeHJ40g=
+
+Name: assets/ultra-manager-claim/android17-6.18/bootstrap.bin
+SHA-256-Digest: amHdnn7xPQg7XdhM5sh6Um9UW1+0ETPI9hYrxSe7IxQ=
+
+Name: assets/ultra-manager-claim/android17-6.18/claim.so
+SHA-256-Digest: sp0HHTeYUDAH60oE92CVk7C413NZYhNGX5yorYppcfI=
+
+Name: assets/ultra-manager-claim/android17-6.18/metadata-000.json.xz.p
+ art
+SHA-256-Digest: LlUTYBosrhDjYDdEj/aFVVsRV+R6FGf+f9qDXd6rNxg=
+
+Name: assets/ultra-manager-claim/bootstrap.bin
+SHA-256-Digest: I9HMwfiE4nACQI728htD8QGDv9WNSdqz+pJi0ISXjts=
+
+Name: assets/ultra-manager-claim/manifest.json
+SHA-256-Digest: Z8kx+GsFKkEthcfPUmqLvFieKUPgz5L6G3u+jLlHa2M=
+
+Name: assets/ultra-manager-claim/materializer.bin
+SHA-256-Digest: iAuUgvB2Hfoo2AqDBVRCP2rKps5UOT9wbmPZuFlshH0=
+
+Name: assets/ultra-manager-claim/permissions.bin
+SHA-256-Digest: QmrvvLlMzc2ZKDC8aMgFKAlL4vdWJMWztyhzKup/TLs=
+
+Name: assets/webview/colors_dark.css
+SHA-256-Digest: 3fprOJhhuwKjvfQJMI4us/3HQMmd1Db1SXuCNn9OEYE=
+
+Name: assets/webview/colors_light.css
+SHA-256-Digest: 4plwAf1aoUt8UNtDt4A2h4QdlllQPWbNaZzS4fK7m+4=
+
+Name: assets/webview/download.js
+SHA-256-Digest: FHtBQBimeT5UI+M6Zwni44f380agnpXLpmw2HdHY7B4=
+
+Name: assets/webview/font.css
+SHA-256-Digest: vzAUDNojZx7OkjuASs8Hu5F3BUY+3swSMWoTBilc/yQ=
+
+Name: assets/webview/markdown.css
+SHA-256-Digest: viiQQDbLZUcU5SVRMgd8yzWaGi+DTEq3NZ5J4PAmE6E=
+
+Name: assets/webview/markdown.js
+SHA-256-Digest: zJbRyer/dXLAvHBpIzBLMDXuBkTPFdaS7yl6CUO3i4k=
+
+Name: assets/webview/suggested_changes.css
+SHA-256-Digest: KtIXwyHXjUQdR5AZLGnbnNZ73sq/RmIkBHnyfh/dGxQ=
+
+Name: assets/webview/syntax_dark.css
+SHA-256-Digest: D1iWgyFnHV6U/u7Ss2h/QeqtmLB9vxVzkLCGwgvavns=
+
+Name: assets/webview/syntax_light.css
+SHA-256-Digest: FDjS0w8m3x3tmU4yPpRMKRbzYr2jKO7HzxzSvLKyqg0=
+
+Name: assets/webview/template.html
+SHA-256-Digest: z1UgIeTfOYRhViEZZixDmQqQ8G5PRQWlSWYaTb8rwLw=
+
+Name: assets/webview/template_dark.html
+SHA-256-Digest: Qbso/cveJO1voXUTKbTnIcHmOsQMAPxxmaygoo/7BMU=
+
+Name: classes.dex
+SHA-256-Digest: u+EeLLTg6ximNd/dpweBE3gKAEtuc3//Kb+98hp03y8=
+
+Name: core/java_features_proto-descriptor-set.proto.bin
+SHA-256-Digest: SNujd+MJgna04Dh8TuK6cPpmwZoMQz+brgrSYa7V2VE=
+
+Name: google/protobuf/any.proto
+SHA-256-Digest: vY+wcr/NObu2UWyNR19LMullAq0SPx81uBGBzrgMkdk=
+
+Name: google/protobuf/api.proto
+SHA-256-Digest: juSRqAAMUqii3r3sTEfTECCA8mfGv7d9ItjBBT941Q8=
+
+Name: google/protobuf/descriptor.proto
+SHA-256-Digest: BLqgn4Ad4B7VcJ+oH2DG4H4o5Mq43WdRLerJeK/1ZnU=
+
+Name: google/protobuf/duration.proto
+SHA-256-Digest: CY4De7RDc9bDDz6ye6kC5xGtF546FYCUEoZ78jLZCCE=
+
+Name: google/protobuf/empty.proto
+SHA-256-Digest: Bd5tEzNqr7iZmJAKdqZ6lfjL1aYAof0X6apsklQstpA=
+
+Name: google/protobuf/field_mask.proto
+SHA-256-Digest: 8prqmVN4bkXvhkmr9nb2+Q2Z6lA5w4o3eXFr1oJIo/I=
+
+Name: google/protobuf/source_context.proto
+SHA-256-Digest: OzlI3JSnNwyqCSeQvZ30C3Z8il3tXGeMQuck/CswiQM=
+
+Name: google/protobuf/struct.proto
+SHA-256-Digest: NYwo7atJgIJEykMmx5vF3242ra+Jurlws6uIy2U+QBs=
+
+Name: google/protobuf/timestamp.proto
+SHA-256-Digest: 9s51970qfqLwMNjzhYWHUU6AMN4su34bZLXD6jFAxlc=
+
+Name: google/protobuf/type.proto
+SHA-256-Digest: 5hT19TJYKx3oNOlqhAMJrSPcYfRnrJKTzTbCcREFbRY=
+
+Name: google/protobuf/wrappers.proto
+SHA-256-Digest: 2dF91SsP91y6Bh5JRJFOZGQMLlpYTJwx2Uqd170D0fY=
+
+Name: java/core/java_features_proto-descriptor-set.proto.bin
+SHA-256-Digest: PooNn6aQDcIrY8hFpq8hU8LXtnsTM31UpwoibwgSVj4=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: KXR0x2xbB2gHfXrgCKLdNYXEWvzUXH4fGQFju1xICCQ=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: t5WHMLwS3U0ixl9/2g8MUBw5b/48HD+tHWAudrzMd/M=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: hPrKy+4YvzglSXTmddgEKMCfxXTFBiFBuK1lTRSnuAY=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: tho5PtH7UK1vQ9qri7THrzURCUQF/U8b3qHAaNhe09w=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: nsaGddaoYZJlS2LdhZ6BQaV3SAcyovUuPyB0rtXHJQw=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: K+TURlqiJjsBT3s8EEoEz0foJ+b/hJ8qnmoOMw5yS7I=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: YPaLaKWXLx/WyTKoXHA1h+UJz3HMpGKwl+mbceIMw/8=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: HPoId7+Uzak5tLD1UcM1lXIcKI23M2EK3Vm7lOZOyFs=
+
+Name: lib/arm64-v8a/libadbroot.so
+SHA-256-Digest: t8PN8TrmrAQksQsrZyg3ok+UyS6hMF1i1EMxPF/8EMY=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA-256-Digest: joyOZagP5W6Ta+HJFFdfliU/wJKjqFAA5NuS62EJg3U=
+
+Name: lib/arm64-v8a/libdfroot.so
+SHA-256-Digest: TTLt9WOR3y2x6MO4bXnfbdceZOZjeXLabpuAYmkxUcg=
+
+Name: lib/arm64-v8a/libksud_ksu.so
+SHA-256-Digest: wT5802w6DA70LSiJMGhS5V7Dpu1WbiKiB7ZO92CFDd0=
+
+Name: lib/arm64-v8a/libmaplesu_bootstrap.so
+SHA-256-Digest: kwSiY6Q3lSpgMKorKjYSLAfVSG5HxqbTvjYXW73jWI0=
+
+Name: lib/arm64-v8a/libmaplesu_busybox.so
+SHA-256-Digest: fk4qH7ULkCa9LvjgIxLKVuROOJ+1yWZmevgpViL4B3k=
+
+Name: lib/arm64-v8a/libmaplesu_dirtyfrag_bootstrap.so
+SHA-256-Digest: 0rSG5U8sXjfMGyEPUqOq6BNMNz4+vS/VDrCwJ4rdWts=
+
+Name: lib/arm64-v8a/libmaplesu_ghostlock_extract.so
+SHA-256-Digest: 1kF++cORCxRXyFo7ZIY4FNjFqoi5LcH0rvi57VzPNv8=
+
+Name: lib/arm64-v8a/libmaplesu_ghostlock_provider.so
+SHA-256-Digest: Q8IMiC75Dtx+qY5MbtdDznEmWs4CCHHV7Um7vqSR2Tg=
+
+Name: lib/arm64-v8a/libmaplesu_ksu.so
+SHA-256-Digest: 97zPNuhTgFYd3Cw/k0aHC1CQTyjFwR7iu0L1xcDAL0k=
+
+Name: lib/arm64-v8a/libmaplesu_l3_su.so
+SHA-256-Digest: DTaHBwEAQ739Mjo9Xh6GuxkdmRs7Js9O+Ix9LHfPxHA=
+
+Name: lib/arm64-v8a/libmaplesu_parasite.so
+SHA-256-Digest: ZNcvybAhKG6K1WQJUqAcqdaImMgBXJ2thEDYUUd31Jo=
+
+Name: lib/arm64-v8a/libmaplesu_patch.so
+SHA-256-Digest: ppRbRqnISCrowO7XkmSb9hfCoJY09qQyd+quo+qGU98=
+
+Name: lib/arm64-v8a/libmaplesu_policy.so
+SHA-256-Digest: ipR5ISnSaEJ/cXigD8PNssyUYDH1wzxNQjDWERjEXoo=
+
+Name: lib/arm64-v8a/libmaplesu_policy_boot.so
+SHA-256-Digest: lZKCrj70qZGmJCyUXG3Zl7I1z5p0y6DQxbHxKkIivvg=
+
+Name: lib/arm64-v8a/libmaplesu_root_consumer.so
+SHA-256-Digest: wOyZkXA6MBMtuMpU3t5dB3Bh23OS/srpn4k1FUdf8bQ=
+
+Name: lib/arm64-v8a/libmaplesu_runtime.so
+SHA-256-Digest: uHxQuQCvbZOGUL0rinwQTZ6EFPZnaort4Oew0rjuxtU=
+
+Name: lib/arm64-v8a/libmaplesu_su.so
+SHA-256-Digest: 7TO6NhxF0qreDWuM+HWuKl/YMcxs+o4b80c09KDVGBs=
+
+Name: lib/arm64-v8a/libmaplesu_tools.so
+SHA-256-Digest: vXppObolMvI7xSk7lL+1WuxdoQjE7DHsgi/lSljBNVY=
+
+Name: lib/arm64-v8a/libmaplesu_ultra_bridge.so
+SHA-256-Digest: NJ7cQ9MR7F1VQY6+vtYdryKva5C1YGHySnUEHt4oADQ=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_any.txt
+SHA-256-Digest: Rqs7CrkX4c0ENYAi9DaJ/YAkqSZgbdj+H7ObL2S69zI=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_common.txt
+SHA-256-Digest: /z7XmP6EImek7xCsTulkHqhb0xjkFtj6rbUZqazsu4s=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_cyrillic.txt
+SHA-256-Digest: w4+ArHjPdw8RuxBWqJpVc9efs3DRb9DO5SJhIdTriT0=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_english.txt
+SHA-256-Digest: Z2pn2dQbvQG61Moz+i/712s5oXcM+W5TYGDLeEOi6yg=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_french.txt
+SHA-256-Digest: elFevAtagg8WrR65iOpRhuhTHkD1XZpSHsPC8xgN6h8=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_german.txt
+SHA-256-Digest: zJvTP0fVkdF2ltR7D70aY1QeYwDRwjNYcoLDGah4Vjo=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_hebrew.txt
+SHA-256-Digest: csGXqAHyPBxSZDUHSXkI0VIQ3meQpPKVmNUK6hjIF9Y=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_hungarian.txt
+SHA-256-Digest: szRyaTJ1Fa6lsjuTeWadLirDONRpXk93NsnyjPbkLQA=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_polish.txt
+SHA-256-Digest: aTbqn7HXIhq1rOwdxqVXSupZ4d5GfX5c3IHLxu5XBOM=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_romanian.txt
+SHA-256-Digest: Qf5QvUM9Fh3SpYLydAb0RRRN3NHhXPpGc7Vi5I7Z4t4=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_russian.txt
+SHA-256-Digest: W9PGqVKaURgIEfUI4sUpQn99//wJOZZ+CE+J7+dOS18=
+
+Name: org/apache/commons/codec/language/bm/ash_approx_spanish.txt
+SHA-256-Digest: LYSYEGPUpurHeC7nl0pLdWLPKJwhHEFP8EruHBS3Nes=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_any.txt
+SHA-256-Digest: aeB0mW/m18ajek5xpxZ7QftmotcmjOpNjyRfCRmaT7c=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_approx_common.txt
+SHA-256-Digest: hOxpU1GM0hSKWbnQTLSfWHB+EeNOGUp/3i70+bZ6wcY=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_common.txt
+SHA-256-Digest: 98/Ti7qR7GdsuEcE1sMa7TpQgfxSPkfX2epIj2O/xQo=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_cyrillic.txt
+SHA-256-Digest: G+0wTMoBO79Sda6xKHCBGs+A+TOZZj0fTn6dHcBa1nI=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_english.txt
+SHA-256-Digest: aCOHAnhhG7Qhl2H/qaOagXdX/D+7dY8Jo+JoqOTewqc=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_french.txt
+SHA-256-Digest: UKJNuU1tkw0pd0w7ouicz77gLWr2KBObC9xe4mM9U5I=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_german.txt
+SHA-256-Digest: HoEAVsNfE/Y6RkRtxRSL4adEJGP6k6vimr0Qz/PPfSA=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_hebrew.txt
+SHA-256-Digest: 17PMJ4prPWBkfRtLMebWeIghT7aRENBSTMYAjPidxQ0=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_hungarian.txt
+SHA-256-Digest: 0Apvz94ixA5jGHomxL43kKwfSOQvkEiWZyewKFRx+/g=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_polish.txt
+SHA-256-Digest: m2FqBkYyGxhfPxPDw0AHxhW/kl4n3+yDVfhCq7gKlQg=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_romanian.txt
+SHA-256-Digest: HAUa6cxhkTf9y54PkjsuMW2mbWvgO/E6G4VoAOEIpNM=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_russian.txt
+SHA-256-Digest: ZxIQSiLlFZ31JSkTsauzBVJjX+DHXrTYYKOs7J6lEls=
+
+Name: org/apache/commons/codec/language/bm/ash_exact_spanish.txt
+SHA-256-Digest: lRbofqtnLimjc/O5OtpvXrKWrdyNw/f11YKAAVzwg4w=
+
+Name: org/apache/commons/codec/language/bm/ash_hebrew_common.txt
+SHA-256-Digest: 2sFGhEWZCias4HByEx2Bc6MzpV1Jg2gXZ1dKrpsLdXE=
+
+Name: org/apache/commons/codec/language/bm/ash_lang.txt
+SHA-256-Digest: UZncfqmvVnJ8ocIrTmEQho/5Z4qm3cC+spdHP0QCxYg=
+
+Name: org/apache/commons/codec/language/bm/ash_languages.txt
+SHA-256-Digest: Ti+uBFvQ0iU7ZNqFsP14LpFnAYldxsr1gUhy25uw/6U=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_any.txt
+SHA-256-Digest: fZMIFsgiIXCNJtsp7F2gRx9dwkBds66ZeoJbzslft1o=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_cyrillic.txt
+SHA-256-Digest: qoYKHqVUNMloZJjKFpleN+t6/bt3pymh5rNYzsZZcFQ=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_english.txt
+SHA-256-Digest: lvSmf0DLcXRHkF8WS/6tqoFeSfoBLQ+4eSSPEdneMaw=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_french.txt
+SHA-256-Digest: 2aeNI229IpSjNIjytUvfhKvPdRruhKLbsL9UVRBoam8=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_german.txt
+SHA-256-Digest: yMkShfz5eOt3GynYjRFWhf+IKeZCNRkE0DBODwW5MJc=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_hebrew.txt
+SHA-256-Digest: 2j3jpRHgri1nzqRfDORGktcQpIT6EH0FHyrcn7dPAZU=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_hungarian.txt
+SHA-256-Digest: 3mZV6p0boRms3MFhG3zBXCVzciZq/qxCEhc4TK1WN3U=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_polish.txt
+SHA-256-Digest: 1t49Pp0XxTeOd9TibhxI1ChSFqlSe7lOhvDuRZ/hHE0=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_romanian.txt
+SHA-256-Digest: mBeDzrxB4Sox2nZcpbQX5qc0RPlOdxkegqj9OYkBEo8=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_russian.txt
+SHA-256-Digest: RTEsJYesA9SUThSLqzDOzy4CDXko8lMu+J8EIyhHgd0=
+
+Name: org/apache/commons/codec/language/bm/ash_rules_spanish.txt
+SHA-256-Digest: wYjVhstO6ho8aNkNLR9XYFx+gOUNQQIPdopcOZoIiEU=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_any.txt
+SHA-256-Digest: DxUJSVuamwG260VH05n95meBpDmmdMGTCBCIPDcRC/o=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_arabic.txt
+SHA-256-Digest: Jy/uZ+ZdmXBjyNj77n6TLmuk0ChUNBs01LH5iR1K6n8=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_common.txt
+SHA-256-Digest: 4yFrrekqP37cOGW/bDsrilgB9dxACtaHK7LAKB1gwwc=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_cyrillic.txt
+SHA-256-Digest: EV3K4fTHPkLYQ2JzUx88d56Iz8sn/Ghma6sIPfIbhrA=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_czech.txt
+SHA-256-Digest: +k6mgEzhu67IzCZLsTqofLMNMNwsrNDVlKdwzeZD8xA=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_dutch.txt
+SHA-256-Digest: d7tljm/IReXe6gLUawjj2dv0Bzxf4TbPhSVJtyjsPZY=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_english.txt
+SHA-256-Digest: Ghcxt7DUsqtVSF1pU7Yw6ntiYCYEbVRKUi0RYjXeBO4=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_french.txt
+SHA-256-Digest: H1O9fZfkkYZGfXieNuw/2ief4ekD1kp4BNcI/CjdKWg=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_german.txt
+SHA-256-Digest: 1z8gloU00v1RMZG3Ch/pY5z40wlwU+IuWnTjh8odYJQ=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_greek.txt
+SHA-256-Digest: 0C0Sr1U/DHe1uaWx4KVltUCNnnt9JGJyPLXAlYwk7qE=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_greeklatin.txt
+SHA-256-Digest: dbZNmRFDpm0Qu4kTICSt/w0Y27T5Ryft5tKGTHYwI5o=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_hebrew.txt
+SHA-256-Digest: 2SScfEhjw84z70QS1MD3F9uNmgJiW1DYUx9rzQJS1Ck=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_hungarian.txt
+SHA-256-Digest: PUUbkKxyGF3dtCQvNB/wvAmmLTciMWtDeNsi5XJ4mx0=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_italian.txt
+SHA-256-Digest: gEwrsEAGkxdA8efHlCv6mlGbJOhoRAxVEKHM7QtCQuI=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_polish.txt
+SHA-256-Digest: R0zrf+GY7SDGfvZHK6HmnM8tFDygvXtDAlM8/fjaJSk=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_portuguese.txt
+SHA-256-Digest: zPFM7Gylk8ELPvGvoQ60aH5tKemTQq+rEF+rNxHEcK8=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_romanian.txt
+SHA-256-Digest: a51VtVEZP/VsPzKjdCM8PKxdPv5pq5QqxN7LnYmvAVg=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_russian.txt
+SHA-256-Digest: h0RdRm7jb53VAID59ElCOZaAZmlgDBI7ofXhnUQykjU=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_spanish.txt
+SHA-256-Digest: t/EPEyaPXm4GnCEHAYJTUof4DLNMOkcMKIA+4kPV0Oo=
+
+Name: org/apache/commons/codec/language/bm/gen_approx_turkish.txt
+SHA-256-Digest: TZiYtHxcXCPJsfFWeLkSAt9gijMjE28QmCinM14RAuc=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_any.txt
+SHA-256-Digest: iQmGG0EBjjv0KWGr/9oSHHHfdFel7y3XJ0Xm6+pfhiY=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_approx_common.txt
+SHA-256-Digest: rX6JoUSLIM91+bxvvfQU3HIUbnKZEGnuuPGREpsV3SQ=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_arabic.txt
+SHA-256-Digest: ZqJ5GhB4/GLCBMfbRHK2r9w3QhRaJZFbppxxJKA7PKA=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_common.txt
+SHA-256-Digest: aPi/v2v/itxpKRuKxHQL1LlEagd/R3WBzn0HRWZTQv8=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_cyrillic.txt
+SHA-256-Digest: O+uea+51MkmUrxyZsk26cidIKvlF/4oAwAxc2svyllg=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_czech.txt
+SHA-256-Digest: /8nh1f4HUB2klvxsQCE/Ng1FcfhWen2R+VkH65Qt29w=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_dutch.txt
+SHA-256-Digest: Ub1znLwK+oP2iYxu2PHwA3TXxEf9HNto5v8VcmdJC3I=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_english.txt
+SHA-256-Digest: dTw6476eSJFgwvgHEt1UR28OVodEU5y7RXw0J3AXT44=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_french.txt
+SHA-256-Digest: RcFZ3UQ+1bmw2Omc4nDWG9e5qOwXFgO3Z+IC+ZfRT9o=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_german.txt
+SHA-256-Digest: 3uh2NxpigruIyvR1w0BBp0p3PmYWLDOPUb3LkuQH0Uw=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_greek.txt
+SHA-256-Digest: FmE2+O53zmhUoiFcx40zrjCfd5gA486Ea1cPu2C+odo=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_greeklatin.txt
+SHA-256-Digest: EDQpoPhz26XGU6PNJsNHvAWwo39vV4tXNia8UTkDULE=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_hebrew.txt
+SHA-256-Digest: cq9Vs5TMym6vFUOWaPclvqhY+je/yy6IkBmdxJxLoU4=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_hungarian.txt
+SHA-256-Digest: vDvDUDuqfdwAR688jXHw/MAnFZ2pa8p84ErfdrO2HLY=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_italian.txt
+SHA-256-Digest: 9NbTqH+KhohPgyMTfqRq7Vdf6xlmHAyvVDTEZVgSC14=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_polish.txt
+SHA-256-Digest: N+vNcIYAEVfZ5bkC/wyjaD1D502Tq3SupDZVyunZzbk=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_portuguese.txt
+SHA-256-Digest: aodPQ+btHhFPi9OZwMPVRU0c1cZGHhyx7pcWJnuVTeo=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_romanian.txt
+SHA-256-Digest: IJEib2qMwdv/ObNrmAQPLq40mHF58ZQU2lRl0kNgH/s=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_russian.txt
+SHA-256-Digest: fHyBqiz+UQ+ujb0Ww/Rlz/YdB3HwAauW5N6jDloukJ0=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_spanish.txt
+SHA-256-Digest: iLSn2lSLi2PC99g0AHXkjsKBRr1o0GYLG5FwMz/etB4=
+
+Name: org/apache/commons/codec/language/bm/gen_exact_turkish.txt
+SHA-256-Digest: i4s3p+jTk70O7FbWauJvgRZV45kwfvPqbKznLeH4O94=
+
+Name: org/apache/commons/codec/language/bm/gen_hebrew_common.txt
+SHA-256-Digest: e12BqqQtw6M21z1AKAeimEo8TRVSDSQ7gSkFkTJGH+Q=
+
+Name: org/apache/commons/codec/language/bm/gen_lang.txt
+SHA-256-Digest: UTw1IPtUu+pGtHBRLzgu645dH9nqf/BvydKj1+JSTCE=
+
+Name: org/apache/commons/codec/language/bm/gen_languages.txt
+SHA-256-Digest: 2THzjJnrxgpPsmwwjusOZ/avyu3r/GfhrVYc+DWnZQ8=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_any.txt
+SHA-256-Digest: 0PQpdO1LmxTvrDCyF5gBuxynucHuQj1Gox/fKM3sRsY=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_arabic.txt
+SHA-256-Digest: 2qP+7a6OGz/jbeqW8PO8BPmbJ5cjufKCKbEopid4g4o=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_cyrillic.txt
+SHA-256-Digest: LO0NUgulHU4+XT3zsWcKaNnC3JxD5A70Y0bFe/6a1v4=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_czech.txt
+SHA-256-Digest: w3gejmlU85K94ah95aKOdYhNm0RZb066BFA92/5AdCY=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_dutch.txt
+SHA-256-Digest: 1nqX2k//QDJftS6OB9pUd/1DMsjM8zsZliEM7rwAswg=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_english.txt
+SHA-256-Digest: M+7uA97nR+mY3U55DXst1PmO1s17vqP3m0BQcVrZB1U=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_french.txt
+SHA-256-Digest: 63kKi7cI+u/hxYxFcjy8Jn7cl7cJGplMDgvceONsYWU=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_german.txt
+SHA-256-Digest: 1CvyU5NdaG27tCxC5EW3EduCwfgcRhzcjM3YHwjeqXY=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_greek.txt
+SHA-256-Digest: uXgXHOZHZHqVtlXHtiYaUVoJBv9xn98PFjtAHWXIzQA=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_greeklatin.txt
+SHA-256-Digest: YGejY53WBOyCB7PWuxHSSQtwHe6Nn9MnuBLtbNux67s=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_hebrew.txt
+SHA-256-Digest: kjtUWJzk4F56cYrgnZZEDgNm7owVLBmBW1sv0sdhiVw=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_hungarian.txt
+SHA-256-Digest: YS1RGFSm1R6sZHEGmFXKo0nuDrzOo349XtUXK4Jd9So=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_italian.txt
+SHA-256-Digest: N6VQwvVBMwSEj3X15oEEuOtzibnpcxmw7Pmv9yipnSc=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_polish.txt
+SHA-256-Digest: WmNRAJ7OWX6ffdk5v1t2S8Pv9Ffpxc/vCkISnxBssvs=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_portuguese.txt
+SHA-256-Digest: d4VJlYzW8RHbB/SWdfoIgiOYpDpCCfjcddXN7FSVDNQ=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_romanian.txt
+SHA-256-Digest: yAVfQmRoYvWni1/msVLgQ5PKeQMjXyRp5i4rSv6mGIU=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_russian.txt
+SHA-256-Digest: SBIUPhA4iLlqw4OVFcIvg7/q5gm71lo47RXxN3ip3eo=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_spanish.txt
+SHA-256-Digest: Dh7tz1yXziV+wlQVGonA9ng7vbnf5Vu2HqURoTthoWw=
+
+Name: org/apache/commons/codec/language/bm/gen_rules_turkish.txt
+SHA-256-Digest: QZPRKj7RG82ASu8DmnyfWNgVooDjF8uAwh1Iqb/ab34=
+
+Name: org/apache/commons/codec/language/bm/lang.txt
+SHA-256-Digest: nNmoeOm+yEnJkaAKsMbyXieXap1192ksFpgSbElvu+I=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_any.txt
+SHA-256-Digest: 0yWSDk7578rpY1/salEYeU/d+F/U7Y4XH0UaCAThnYY=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_common.txt
+SHA-256-Digest: +L4Bnw87MDjHs6GvlmJ1mFOgu6t3DUQ1ojrR8+H+K38=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_french.txt
+SHA-256-Digest: E+uq2OOP18V06pNcrjAVQVSsW/BlDUVaNnaNxd0mGb4=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_hebrew.txt
+SHA-256-Digest: 3i03XCU664RvksIqKADRXV6KVAwUgkWA+TewljfzeoI=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_italian.txt
+SHA-256-Digest: O7pLn0WtZ3exJmE1773yu927yZrBzdIy3AdTE17UcwU=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_portuguese.txt
+SHA-256-Digest: /ZqPxUohR09HmMMbfkn2nGAkRa/VVES814zWhKgZzmA=
+
+Name: org/apache/commons/codec/language/bm/sep_approx_spanish.txt
+SHA-256-Digest: LrfCNcmEf6UCxZ8HIjecu9f9l31dF6IKFIzrzMJbN6k=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_any.txt
+SHA-256-Digest: /aSswl2ASJOMjjlLw3bzw1VBbtQkSeqQP/BhC3zIPdM=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_approx_common.txt
+SHA-256-Digest: mUR7kqB1cByI/XNxIZinsY/SF/Qihj/MBIYKPbu6wv8=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_common.txt
+SHA-256-Digest: AWtE8jJdrIeFLJTGtFqKq3JGoBT/XpEafs6Z3mkHacw=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_french.txt
+SHA-256-Digest: 87sIFF5q7ZAN3eLsT4tydIW8kCOXRfykbntWl4oR2Lo=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_hebrew.txt
+SHA-256-Digest: e33z5nRPN7Pa0DyB10k5QoKkB7vSFENS2FDy2gH+DLI=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_italian.txt
+SHA-256-Digest: EFo5GXrvSGrYJrOuwFDyjPAaOFuHuzRDFyCR5QMLutc=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_portuguese.txt
+SHA-256-Digest: EtVchytmH4LVwEVR4P1rVCI6okRZ1de6dhcsgEKNmx4=
+
+Name: org/apache/commons/codec/language/bm/sep_exact_spanish.txt
+SHA-256-Digest: lceUPdwzH7RPrMb5SJ4UX3Pe7fvmKC5Rgxc6v6Nh6xU=
+
+Name: org/apache/commons/codec/language/bm/sep_hebrew_common.txt
+SHA-256-Digest: GaiFOqOxMmXI6wLhtAlkmw7eg4pGiSnL+ALyGg3PZ/c=
+
+Name: org/apache/commons/codec/language/bm/sep_lang.txt
+SHA-256-Digest: c0wTCsxyS7ilHU/YSh2iAamhcTa7NPN3PrmTHbu0NqM=
+
+Name: org/apache/commons/codec/language/bm/sep_languages.txt
+SHA-256-Digest: OddGJzq3FskEFMy5xM9qB3FJBq2M16fxZOhF0ciNEds=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_any.txt
+SHA-256-Digest: +ton3PcEPxw6zF5FRu8AeM++o4iFp7yPW0MO6DSo2eQ=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_french.txt
+SHA-256-Digest: qyV5BEpWaO5vk6TqFWDRosZRX3BCC49RLu5KXLrhNt4=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_hebrew.txt
+SHA-256-Digest: Wv9TjqtTmTmSHVeevsKTda55z3tQUHbKwRXUn9xWvto=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_italian.txt
+SHA-256-Digest: lly0wnvKJJlY4JLacT9lSLQSiHA1CKsXbooTCf713Zc=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_portuguese.txt
+SHA-256-Digest: 353Rer/s/WithWMiRUngsiYol6gMjZJfA0wiLM+KMsY=
+
+Name: org/apache/commons/codec/language/bm/sep_rules_spanish.txt
+SHA-256-Digest: jf5ier0X4E1hkAFtySOPRXVxNWXdHBs1U3NNIHpoqxw=
+
+Name: org/apache/commons/codec/language/dmrules.txt
+SHA-256-Digest: qaYkRhepzS/GUOJNjgxTPtEEbkii/3OTEZa3pI2cfwo=
+
+Name: org/commonmark/internal/util/entities.txt
+SHA-256-Digest: CV0ijTYr94xTxKmx2brraOKDokx+xKc/sw14l5Ar/3s=
+
+Name: res/drawable-hdpi/ic_launcher_foreground.png
+SHA-256-Digest: Fm5v2pG8x3nuf+OIZCnAb9ildoUAjhR5pQ/zk1RPR/g=
+
+Name: res/drawable-hdpi/maplesu_splash_brand.png
+SHA-256-Digest: 7cokX32LpWywqCIxca6daacUKsJWK9PwtThhQt01EeE=
+
+Name: res/drawable-mdpi/ic_launcher_foreground.png
+SHA-256-Digest: QD7uI+udBGCTUBrUuyrNKiZtH6cW3QddgIXE6dpTPFg=
+
+Name: res/drawable-mdpi/maplesu_splash_brand.png
+SHA-256-Digest: YzosDXsNDWBHtHHAlGvXvfH+J8mNVqt+ISBeX61FSvQ=
+
+Name: res/drawable-nodpi/art_default.jpg
+SHA-256-Digest: AzNvQzChehlhlfWD8eSnGP1gvNYENBhTRY/YC9mTyss=
+
+Name: res/drawable-nodpi/troll_face.png
+SHA-256-Digest: ulxbsA2Jcrn5NQ0a03uK5JI5VoqsisRsGxkar58JmCY=
+
+Name: res/drawable-xhdpi/ic_launcher_foreground.png
+SHA-256-Digest: K1UnbwT/Ae41kDWA1YupleEWPMFTYSKrVbnw9Y+RPqE=
+
+Name: res/drawable-xhdpi/maplesu_splash_brand.png
+SHA-256-Digest: EKqDS2ohzJ0i7RsS0YwMbRx0v1CcepOWbzZE3Y5Y7rY=
+
+Name: res/drawable-xxhdpi/ic_launcher_foreground.png
+SHA-256-Digest: 48f0FONdKRle5OAdFWHAIGERcbks35ilLZWxxXlVp3U=
+
+Name: res/drawable-xxhdpi/maplesu_splash_brand.png
+SHA-256-Digest: zzuV3JEmjcuWLjp5B1MODsqkdBSsbB5dF6keXj3sBUQ=
+
+Name: res/drawable-xxxhdpi/ic_launcher_foreground.png
+SHA-256-Digest: 8RpeWgAKDXgmscokJq2lEz41PGKF976J+P4m6wGbg+E=
+
+Name: res/drawable-xxxhdpi/maplesu_splash_brand.png
+SHA-256-Digest: Bv2JRMx0nYUupTZROzBRxtqInlUSUN+pLwC0meTqb+0=
+
+Name: res/drawable/ic_logo_vector.xml
+SHA-256-Digest: 502rUqODbNhQu85vFjwOsPKCWRPQl5KfFylBauVw/GA=
+
+Name: res/mipmap-anydpi/ic_launcher.xml
+SHA-256-Digest: Ozk6ZuHb6fZtxMwWNVfDPTifWS8TD4MqXbmmhdPJG0k=
+
+Name: res/xml-v35/_generated_res_locale_config.xml
+SHA-256-Digest: NLTb5UEZvYNbo7tSX7+YuL1BB8dpbxO54cLIY/MmmZE=
+
+Name: res/xml/_generated_res_locale_config.xml
+SHA-256-Digest: zNyzdzb6QtBa9KFosUgxGtUevuPOyMSbfDcnEUbbR5s=
+
+Name: res/xml/backup_rules.xml
+SHA-256-Digest: O5+bhvdSftme2i0Bpekn1Cwmrrh28/LI0V3ODBQ99K8=
+
+Name: res/xml/data_extraction_rules.xml
+SHA-256-Digest: 1sF7teRDFJba8e4ZU87GEk1XESOZVEE0p8BBBdZX6+s=
+
+Name: res/xml/filepaths.xml
+SHA-256-Digest: 37fMno+uYgq5gYLLyeQvrnf3AXqiMLK0iJFemdE5deI=
+
+Name: res/xml/network_security_config.xml
+SHA-256-Digest: 12bozbGAk7F/SWkYc2GU+dTQvTtX7+/I2XAP5AzSerM=
+
+Name: resources.arsc
+SHA-256-Digest: bNPHP7r9E3kI7nt97OFDDvX8xqzYyPYzX1dGrgE3W08=
+
+Name: src/google/protobuf/any.proto
+SHA-256-Digest: ZGKYmcfuJrWCpoD/yPIW9s9btKI0gnMgovOY11v7e8A=
+
+Name: src/google/protobuf/api.proto
+SHA-256-Digest: vR7BceYMMqSZmZKImLU/6w84P4YSRQ3s+UN+5zs0e2w=
+
+Name: src/google/protobuf/descriptor.proto
+SHA-256-Digest: 5+nUs4IlWTPlCcKy0DWXlIAIvKTDd/ycLxAnB91/4f0=
+
+Name: src/google/protobuf/duration.proto
+SHA-256-Digest: qKrmLbAT2I7NPnc+abBQrTjfGsS17fjjNYfJeBLZK/U=
+
+Name: src/google/protobuf/empty.proto
+SHA-256-Digest: DGY0Fo7uFM7i+zHJhyvYwQUJAPBZ6tywHIwgxDR35lI=
+
+Name: src/google/protobuf/field_mask.proto
+SHA-256-Digest: 1cgZZsQzzUaR3f7qBC+BjtfIYnB/Edyk//xHwlz6o/A=
+
+Name: src/google/protobuf/source_context.proto
+SHA-256-Digest: NpZ98SD7cbP5Jwo3WHUekSzKqqeYYGgH+4+xRLnDvrI=
+
+Name: src/google/protobuf/struct.proto
+SHA-256-Digest: iKxAN588P8QxvpoX7i72SpkJh10EXokDGIqoHnb7gh0=
+
+Name: src/google/protobuf/timestamp.proto
+SHA-256-Digest: hj4i9ZkZcahewmsJHBPvpS6iwA/ZTPntL3FySRPsAuk=
+
+Name: src/google/protobuf/type.proto
+SHA-256-Digest: frROts0YFOLRugVbIq0EfYV6KnYyQ5wUClXba9jrKTs=
+
+Name: src/google/protobuf/wrappers.proto
+SHA-256-Digest: 92NonbmSo1VH17jFoiiggDqCjaaY6YE4VvIl6+vWpYc=
+

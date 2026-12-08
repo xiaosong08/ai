@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="close_sheet">បិទសន្លឹក</string>
+    <string name="default_error_message">ការបញ្ចូល​មិនត្រឹមត្រូវ</string>
+    <string name="default_popup_window_title">វិនដូ​លោតឡើង</string>
+    <string name="home">ទំព័រដើម</string>
+    <string name="home_click_to_install">ចុចដើម្បីដំឡើង</string>
+    <string name="home_lkm_custom">ផ្ទាល់ខ្លួន</string>
+    <string name="home_not_installed">មិនទាន់បានដំឡើង</string>
+    <string name="in_progress">កំពុងដំណើរការ</string>
+    <string name="indeterminate">បានធីកខ្លះ</string>
+    <string name="m3c_bottom_sheet_collapse_description">បង្រួម​សន្លឹកខាងក្រោម</string>
+    <string name="m3c_bottom_sheet_dismiss_description">ច្រានចោល​សន្លឹកខាងក្រោម</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">ដង​អូស</string>
+    <string name="m3c_bottom_sheet_expand_description">ពង្រីក​សន្លឹកខាងក្រោម</string>
+    <string name="m3c_bottom_sheet_pane_title">សន្លឹក​ខាងក្រោម</string>
+    <string name="m3c_dialog">ប្រអប់</string>
+    <string name="m3c_search_bar_search">ស្វែងរក</string>
+    <string name="m3c_snackbar_pane_title">ជូន​ដំណឹង</string>
+    <string name="m3c_suggestions_available">ការណែនាំខាងក្រោម</string>
+    <string name="not_selected">មិនបាន​ជ្រើសរើស</string>
+    <string name="profile_flags_desc_no_new_privs">ទប់ស្កាត់ការបង្កើនសិទ្ធិបន្ថែមតាមរយៈ MapleSU នៅក្នុងបរិបទនៃប្រវត្តិរូប root នេះ។</string>
+    <string name="require_kernel_version">តម្រូវឱ្យធ្វើបច្ចុប្បន្នភាពខឺណែល។ ប៉ះដើម្បីដំឡើង។</string>
+    <string name="require_kernel_version_gki">តម្រូវឱ្យធ្វើបច្ចុប្បន្នភាពខឺណែល។</string>
+    <string name="require_manager_version">តម្រូវឱ្យធ្វើបច្ចុប្បន្នភាពកម្មវិធីគ្រប់គ្រង។</string>
+    <string name="selected">បានជ្រើសរើស</string>
+    <string name="settings_kernel_umount">Kernel umount</string>
+    <string name="settings_kernel_umount_summary">ឥរិយាបថ umount កម្រិតខឺណែលគ្រប់គ្រងដោយ KernelSU</string>
+    <string name="settings_sucompat">កែផ្លូវ su binary</string>
+    <string name="settings_sucompat_summary">បញ្ជូន /system/bin/su ទៅកាន់ ksud សម្រាប់កម្មវិធីដែលបានទទួលសិទ្ធិ Superuser នៅក្នុងទម្រង់កម្មវិធី; មានប្រសិទ្ធភាពសម្រាប់ដំណើរការថ្មីប៉ុណ្ណោះ។</string>
+    <string name="state_empty">ទទេ</string>
+    <string name="state_off">បិទ</string>
+    <string name="state_on">បើក</string>
+    <string name="switch_role">ប៊ូតុង​បិទបើក</string>
+    <string name="tab">Tab</string>
+    <string name="template_percent">%1$d ភាគរយ។</string>
+    <string name="tooltip_description">កំណត់​ពន្យល់</string>
+    <string name="tooltip_label">បង្ហាញ​កំណត់​ពន្យល់</string>
+</resources>

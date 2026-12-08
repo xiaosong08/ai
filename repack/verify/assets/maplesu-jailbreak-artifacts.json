@@ -1,0 +1,1508 @@
+{
+  "schemaVersion": 2,
+  "generatedAtUtc": "2026-12-08T02:44:56.502836+00:00",
+  "contract": "TRANSIENT_PROVIDER_RESTORE_V1",
+  "koVariant": "minimal",
+  "sourceCommit": "ccd61e7c516df1469d335e41638e881328136dbc",
+  "derivedKoSourceRebuilt": false,
+  "artifacts": [
+    {
+      "name": "libmaplesu_root_consumer.so",
+      "sha256": "038344a0cde7369ab678f8d05b597d3f15d9fdfae8869c607ac74701544be130",
+      "bytes": 2544928,
+      "provider": "shared",
+      "targetKmi": "",
+      "koVariant": "minimal",
+      "koFile": "",
+      "koSha256": "",
+      "koImages": {}
+    },
+    {
+      "name": "libdfroot.so",
+      "sha256": "3210e010e37a998d6c2cf0a1fe2c3d380d822d1e9f09fda5d7d795f358e80adb",
+      "bytes": 224992,
+      "provider": "dirtyfrag",
+      "targetKmi": "",
+      "koVariant": "minimal",
+      "koFile": "",
+      "koSha256": "",
+      "koImages": {
+        "android12-5.10": {
+          "sha256": "9158d8a38ed62a65e618e3fc69a776684bb991096706b396038eadeaa5652f78",
+          "bytes": 17736
+        },
+        "android13-5.10": {
+          "sha256": "984e9be54b3ee82d87468230cdf1e6031147836df1c0755bdbda0965b312ae11",
+          "bytes": 12904
+        },
+        "android13-5.15": {
+          "sha256": "159df57283fc19c2c6647001b4e227be6c861caffaad0f7ae1b1ed6a11d25f2d",
+          "bytes": 17672
+        },
+        "android14-5.15": {
+          "sha256": "9737000c318498732f6104fe14a8033b7d657bc7de5273df8c3c93bfc63ceb0c",
+          "bytes": 13144
+        },
+        "android14-6.1": {
+          "sha256": "497c567bea825d9c928b8bdb6613b98bd6fa6976b6f94af5925fafb40e14a71c",
+          "bytes": 9248
+        },
+        "android15-6.6": {
+          "sha256": "a8dffe06010e23d218117487b0f3743c2cacfd1041c173d6d19bb3dc294c585b",
+          "bytes": 9712
+        },
+        "android16-6.12": {
+          "sha256": "5c828b9e9084ab7a98153656799ee16decd61b7bad5bbf4661345ee95d6a797b",
+          "bytes": 9776
+        },
+        "android17-6.18": {
+          "sha256": "2e3d0509e00b741c21b8c1f548414e8e54c76ce639d9e77e3f7bb6d0c2aec7ef",
+          "bytes": 9840
+        }
+      }
+    },
+    {
+      "name": "libmaplesu_dirtyfrag_bootstrap.so",
+      "sha256": "089e52f86a6693d2c4d27c36fe14688b0edf863fdccd3b4fcaf1d99ef7e3a9d2",
+      "bytes": 282728,
+      "provider": "dirtyfrag",
+      "targetKmi": "",
+      "koVariant": "minimal",
+      "koFile": "",
+      "koSha256": "",
+      "koImages": {
+        "android12-5.10": {
+          "sha256": "9158d8a38ed62a65e618e3fc69a776684bb991096706b396038eadeaa5652f78",
+          "bytes": 17736
+        },
+        "android13-5.10": {
+          "sha256": "984e9be54b3ee82d87468230cdf1e6031147836df1c0755bdbda0965b312ae11",
+          "bytes": 12904
+        },
+        "android13-5.15": {
+          "sha256": "159df57283fc19c2c6647001b4e227be6c861caffaad0f7ae1b1ed6a11d25f2d",
+          "bytes": 17672
+        },
+        "android14-5.15": {
+          "sha256": "9737000c318498732f6104fe14a8033b7d657bc7de5273df8c3c93bfc63ceb0c",
+          "bytes": 13144
+        },
+        "android14-6.1": {
+          "sha256": "497c567bea825d9c928b8bdb6613b98bd6fa6976b6f94af5925fafb40e14a71c",
+          "bytes": 9248
+        },
+        "android15-6.6": {
+          "sha256": "a8dffe06010e23d218117487b0f3743c2cacfd1041c173d6d19bb3dc294c585b",
+          "bytes": 9712
+        },
+        "android16-6.12": {
+          "sha256": "5c828b9e9084ab7a98153656799ee16decd61b7bad5bbf4661345ee95d6a797b",
+          "bytes": 9776
+        },
+        "android17-6.18": {
+          "sha256": "2e3d0509e00b741c21b8c1f548414e8e54c76ce639d9e77e3f7bb6d0c2aec7ef",
+          "bytes": 9840
+        }
+      }
+    },
+    {
+      "name": "libmaplesu_ghostlock_provider.so",
+      "sha256": "7c9b4099cffaab481fcdbd9ef2fbea9c202cccb93c63f5bc7b18477f81bf56d9",
+      "bytes": 4458640,
+      "provider": "ghostlock",
+      "targetKmi": "",
+      "koVariant": "minimal",
+      "koFile": "",
+      "koSha256": "",
+      "koImages": {}
+    },
+    {
+      "name": "libmaplesu_ghostlock_extract.so",
+      "sha256": "17a1baa6e4b4ae4ea2515c05ad8feafb960db12d6716c1c9263e3d0a5ab5b252",
+      "bytes": 2489608,
+      "provider": "ghostlock",
+      "targetKmi": "",
+      "koVariant": "minimal",
+      "koFile": "",
+      "koSha256": "",
+      "koImages": {}
+    }
+  ],
+  "profiles": [
+    {
+      "release": "5.15-template",
+      "file": "5.15-template.conf"
+    },
+    {
+      "release": "6.1-template",
+      "file": "6.1-template.conf"
+    },
+    {
+      "release": "6.6-template",
+      "file": "6.6-template.conf"
+    },
+    {
+      "release": "6.12-template",
+      "file": "6.12-template.conf"
+    },
+    {
+      "release": "5.10.236-android12-9-00014-gb97c62c4e7d1-ab13436420",
+      "file": "5.10.236-android12-9-00014-gb97c62c4e7d1-ab13436420.conf"
+    },
+    {
+      "release": "5.15.41-android13-8-g8dc4c75ab7d8-ab1673212412",
+      "file": "5.15.41-android13-8-g8dc4c75ab7d8-ab1673212412.conf"
+    },
+    {
+      "release": "5.15.119-android13-8-g6ff5097ee32a-ab1764665171",
+      "file": "5.15.119-android13-8-g6ff5097ee32a-ab1764665171.conf"
+    },
+    {
+      "release": "5.15.167-android13-8-00017-gb1f32b310a30-ab12826353",
+      "file": "5.15.167-android13-8-00017-gb1f32b310a30-ab12826353.conf"
+    },
+    {
+      "release": "5.15.178-android13-8-00025-g7feb0b0b7cd8-ab14134651",
+      "file": "5.15.178-android13-8-00025-g7feb0b0b7cd8-ab14134651.conf"
+    },
+    {
+      "release": "5.15.189-android13-8-00016-g51bba4309aac-ab14546557",
+      "file": "5.15.189-android13-8-00016-g51bba4309aac-ab14546557.conf"
+    },
+    {
+      "release": "5.15.189-android13-8-00004-g1c3825f8ac0a-ab14110541",
+      "file": "5.15.189-android13-8-00004-g1c3825f8ac0a-ab14110541.conf"
+    },
+    {
+      "release": "5.15.206-android13-8-00056-g3f87b8704e9e-ab15683575",
+      "file": "5.15.206-android13-8-00056-g3f87b8704e9e-ab15683575.conf"
+    },
+    {
+      "release": "6.1.25-android14-11-maybe-dirty",
+      "file": "6.1.25-android14-11-maybe-dirty.conf"
+    },
+    {
+      "release": "6.1.78-android14-11-gb6577b760481-ab12075023",
+      "file": "6.1.78-android14-11-gb6577b760481-ab12075023.conf"
+    },
+    {
+      "release": "6.1.115-android14-11-ga2521ca27699-ab13294383",
+      "file": "6.1.115-android14-11-ga2521ca27699-ab13294383.conf"
+    },
+    {
+      "release": "6.1.118-android14-11-ga3b9c44908dd-ab13320413",
+      "file": "6.1.118-android14-11-ga3b9c44908dd-ab13320413.conf"
+    },
+    {
+      "release": "6.1.118-android14-11-gca0ef6d17716-ab13624819",
+      "file": "6.1.118-android14-11-gca0ef6d17716-ab13624819.conf"
+    },
+    {
+      "release": "6.1.134-android14-11-maybe-dirty",
+      "file": "6.1.134-android14-11-maybe-dirty.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g0c3d559bcd85-ab14529422",
+      "file": "6.1.138-android14-11-g0c3d559bcd85-ab14529422.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g151cf2b6bfbe-ab13719792",
+      "file": "6.1.138-android14-11-g151cf2b6bfbe-ab13719792.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g6ab8c9a86a33-ab14396278",
+      "file": "6.1.138-android14-11-g6ab8c9a86a33-ab14396278.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g44bda9e8f6e9-ab13792638",
+      "file": "6.1.138-android14-11-g44bda9e8f6e9-ab13792638.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g965475777129-mi",
+      "file": "6.1.138-android14-11-g965475777129-mi.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g2ecae636cf9b-ab14676408",
+      "file": "6.1.138-android14-11-g2ecae636cf9b-ab14676408.conf"
+    },
+    {
+      "release": "6.1.138-android14-11-g51f8c580613d-ab13911623",
+      "file": "6.1.138-android14-11-g51f8c580613d-ab13911623.conf"
+    },
+    {
+      "release": "6.1.145-android14-11-g09f1c0074ad7-ab14226177",
+      "file": "6.1.145-android14-11-g09f1c0074ad7-ab14226177.conf"
+    },
+    {
+      "release": "6.1.145-android14-11-g11c274d0441f-ab14259673",
+      "file": "6.1.145-android14-11-g11c274d0441f-ab14259673.conf"
+    },
+    {
+      "release": "6.1.145-android14-11-g74d1702dab4d-ab14669069",
+      "file": "6.1.145-android14-11-g74d1702dab4d-ab14669069.conf"
+    },
+    {
+      "release": "6.1.145-android14-11-geaa643a2c0ee-ab14763719",
+      "file": "6.1.145-android14-11-geaa643a2c0ee-ab14763719.conf"
+    },
+    {
+      "release": "6.1.145-android14-11-g9b69cc399ae1-ab14819715",
+      "file": "6.1.145-android14-11-g9b69cc399ae1-ab14819715.conf"
+    },
+    {
+      "release": "6.1.157-android14-11-ga8b0b542991e-ab15601211",
+      "file": "6.1.157-android14-11-ga8b0b542991e-ab15601211.conf"
+    },
+    {
+      "release": "6.1.157-android14-11-gbd23337e42e7-ab14791245",
+      "file": "6.1.157-android14-11-gbd23337e42e7-ab14791245.conf"
+    },
+    {
+      "release": "6.1.157-android14-11-g82d681c9b06b-ab14634535",
+      "file": "6.1.157-android14-11-g82d681c9b06b-ab14634535.conf"
+    },
+    {
+      "release": "6.1.162-android14-11-gce140c0e5bf5-ab15450923",
+      "file": "6.1.162-android14-11-gce140c0e5bf5-ab15450923.conf"
+    },
+    {
+      "release": "6.1.162-android14-11-g752d9c17787d-ab15574904",
+      "file": "6.1.162-android14-11-g752d9c17787d-ab15574904.conf"
+    },
+    {
+      "release": "6.1.162-android14-11-g5e8b0cffebd1-ab15202165",
+      "file": "6.1.162-android14-11-g5e8b0cffebd1-ab15202165.conf"
+    },
+    {
+      "release": "6.6.30-android15-8-g54dcbfbef792-ab12368803-4k",
+      "file": "6.6.30-android15-8-g54dcbfbef792-ab12368803-4k.conf"
+    },
+    {
+      "release": "6.6.30-android15-8-g6b55ce738535-4k",
+      "file": "6.6.30-android15-8-g6b55ce738535-4k.conf"
+    },
+    {
+      "release": "6.6.30-android15-8-g24ffe62b0a0e-abogki387229724-4k",
+      "file": "6.6.30-android15-8-g24ffe62b0a0e-abogki387229724-4k.conf"
+    },
+    {
+      "release": "6.6.77-android15-8-g4a507830d890-ab13636293-4k",
+      "file": "6.6.77-android15-8-g4a507830d890-ab13636293-4k.conf"
+    },
+    {
+      "release": "6.6.77-android15-8-g63ce7556864c-ab13994517-4k",
+      "file": "6.6.77-android15-8-g63ce7556864c-ab13994517-4k.conf"
+    },
+    {
+      "release": "6.6.77-android15-8-gca30f3b4bef6-abogki440974771-4k",
+      "file": "6.6.77-android15-8-gca30f3b4bef6-abogki440974771-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g096cdb6ecefc-ab14358676-4k",
+      "file": "6.6.89-android15-8-g096cdb6ecefc-ab14358676-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g0889fe95bb10-ab14402178-4k",
+      "file": "6.6.89-android15-8-g0889fe95bb10-ab14402178-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g8e4be6b47e40-ab14134548-4k",
+      "file": "6.6.89-android15-8-g8e4be6b47e40-ab14134548-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g42db9ecb036b-ab14487600-4k",
+      "file": "6.6.89-android15-8-g42db9ecb036b-ab14487600-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-gb99b4586a3ee-ab13754593-4k",
+      "file": "6.6.89-android15-8-gb99b4586a3ee-ab13754593-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k",
+      "file": "6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-gf4dc45704e54-abogki446052083-4k",
+      "file": "6.6.89-android15-8-gf4dc45704e54-abogki446052083-4k.conf"
+    },
+    {
+      "release": "6.6.92-android15-8-g3637f4904cf5-ab13944661-4k",
+      "file": "6.6.92-android15-8-g3637f4904cf5-ab13944661-4k.conf"
+    },
+    {
+      "release": "6.6.102-android15-8-gab8eb70a71b8-ab14350911-4k",
+      "file": "6.6.102-android15-8-gab8eb70a71b8-ab14350911-4k.conf"
+    },
+    {
+      "release": "6.6.102-android15-8-gb01b41c2647c-ab15574720-4k",
+      "file": "6.6.102-android15-8-gb01b41c2647c-ab15574720-4k.conf"
+    },
+    {
+      "release": "6.6.102-android15-8-gfe76d1bc97fd-ab14689815-4k",
+      "file": "6.6.102-android15-8-gfe76d1bc97fd-ab14689815-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-g2e6b9c3812c5-ab15114928-4k",
+      "file": "6.6.118-android15-8-g2e6b9c3812c5-ab15114928-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-g93e223c276e7-abogki500782043-4k",
+      "file": "6.6.118-android15-8-g93e223c276e7-abogki500782043-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-g608a629fedf7-ab15154340-4k",
+      "file": "6.6.118-android15-8-g608a629fedf7-ab15154340-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-gbf8cd367de7a-ab15314822-4k",
+      "file": "6.6.118-android15-8-gbf8cd367de7a-ab15314822-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-gc44b714366cc-abogki519650608-4k",
+      "file": "6.6.118-android15-8-gc44b714366cc-abogki519650608-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k",
+      "file": "6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-ge58033dc8ea6-abogki498046332-4k",
+      "file": "6.6.118-android15-8-ge58033dc8ea6-abogki498046332-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-gebdfad32d749-ab15099304-4k",
+      "file": "6.6.118-android15-8-gebdfad32d749-ab15099304-4k.conf"
+    },
+    {
+      "release": "6.6.118-android15-8-g21be90ecfb5e-ab15480137-4k",
+      "file": "6.6.118-android15-8-g21be90ecfb5e-ab15480137-4k.conf"
+    },
+    {
+      "release": "6.6.127-android15-8-gb947b5758b2a-ab15580855-4k",
+      "file": "6.6.127-android15-8-gb947b5758b2a-ab15580855-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-g16e473de48a3-abogki462654244-4k",
+      "file": "6.12.23-android16-5-g16e473de48a3-abogki462654244-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-g75e9b1c7ae7c-abogki463945075-4k",
+      "file": "6.12.23-android16-5-g75e9b1c7ae7c-abogki463945075-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-g82efd98459a2-ab14457512-4k",
+      "file": "6.12.23-android16-5-g82efd98459a2-ab14457512-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-ga8f88ad96df3-ab13929693-4k",
+      "file": "6.12.23-android16-5-ga8f88ad96df3-ab13929693-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-gb2a876903b49-ab14541642-4k",
+      "file": "6.12.23-android16-5-gb2a876903b49-ab14541642-4k.conf"
+    },
+    {
+      "release": "6.12.23-android16-5-gf1bdb13583da-ab13761046-4k",
+      "file": "6.12.23-android16-5-gf1bdb13583da-ab13761046-4k.conf"
+    },
+    {
+      "release": "6.12.30-android16-5-g6e872b4863d6-ab13847919-4k",
+      "file": "6.12.30-android16-5-g6e872b4863d6-ab13847919-4k.conf"
+    },
+    {
+      "release": "6.12.30-android16-5-g1750f757fabe-ab13938768-4k",
+      "file": "6.12.30-android16-5-g1750f757fabe-ab13938768-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-g1d46253471dd-ab15048002-4k",
+      "file": "6.12.38-android16-5-g1d46253471dd-ab15048002-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-g3c4da6410bcb-ab13872285-4k",
+      "file": "6.12.38-android16-5-g3c4da6410bcb-ab13872285-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-g665eafb62659-ab14778838-4k",
+      "file": "6.12.38-android16-5-g665eafb62659-ab14778838-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-g74ad46052215-ab14494108-4k",
+      "file": "6.12.38-android16-5-g74ad46052215-ab14494108-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-g844001fb8721-ab14552068-4k",
+      "file": "6.12.38-android16-5-g844001fb8721-ab14552068-4k.conf"
+    },
+    {
+      "release": "6.12.38-android16-5-gb575a0b6e647-ab14355190-4k",
+      "file": "6.12.38-android16-5-gb575a0b6e647-ab14355190-4k.conf"
+    },
+    {
+      "release": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+      "file": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k.conf"
+    }
+  ],
+  "profileFiles": [
+    {
+      "file": "5.10.236-android12-9-00014-gb97c62c4e7d1-ab13436420.conf",
+      "sha256": "e7c70ae0eba00dda89df49b76e2d2f373f9d5213e8f3e9c87177a91c6ae3acaa",
+      "bytes": 3152
+    },
+    {
+      "file": "5.15-template.conf",
+      "sha256": "cb4b9b1556bd33390d22830fadd83edddff85052b647d5d7aba3f9f994a30a0a",
+      "bytes": 4848
+    },
+    {
+      "file": "5.15.119-android13-8-g6ff5097ee32a-ab1764665171.conf",
+      "sha256": "215e18db4b8d5a93457cd8939300717736137651e46ef1fac0e829614f883eac",
+      "bytes": 2026
+    },
+    {
+      "file": "5.15.167-android13-8-00017-gb1f32b310a30-ab12826353.conf",
+      "sha256": "5cb9c40cb4914fc14e1d7ccbc756b644edefc09ea552999901c7a98efb0eb219",
+      "bytes": 2103
+    },
+    {
+      "file": "5.15.178-android13-8-00025-g7feb0b0b7cd8-ab14134651.conf",
+      "sha256": "c0a8be2a392c8422871c4ff4d33a77572ffabbaff962a8c795354e3e5a4891b4",
+      "bytes": 1495
+    },
+    {
+      "file": "5.15.189-android13-8-00004-g1c3825f8ac0a-ab14110541.conf",
+      "sha256": "48dec3f20abdb512493c86cc66fd9a91a6029fa408bdf8328d90f1eb17ff86ba",
+      "bytes": 1481
+    },
+    {
+      "file": "5.15.189-android13-8-00016-g51bba4309aac-ab14546557.conf",
+      "sha256": "f71231d73c7242bc52603e2778964787dd0d12b17976fc04a96626ea88a882b3",
+      "bytes": 1418
+    },
+    {
+      "file": "5.15.206-android13-8-00056-g3f87b8704e9e-ab15683575.conf",
+      "sha256": "1c54a441e8976df9be883ecb5e75a895dcf8b38628b5fea6ddbd359ab77ce0ce",
+      "bytes": 1572
+    },
+    {
+      "file": "5.15.41-android13-8-g8dc4c75ab7d8-ab1673212412.conf",
+      "sha256": "062348ec01fb10171cf88b247288cc7488e8e12ddec9769abd6e0ff40d0f857a",
+      "bytes": 2362
+    },
+    {
+      "file": "6.1-template.conf",
+      "sha256": "634decc15e3bd6da6c1ee41c2a86afb04d2b1054b7f1a1cf18afea261fe7bdb0",
+      "bytes": 3683
+    },
+    {
+      "file": "6.1.115-android14-11-ga2521ca27699-ab13294383.conf",
+      "sha256": "e2f59fd7b11a519c10336e1cb05dbf31aa627585c34968e960058c943031b1c6",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.118-android14-11-ga3b9c44908dd-ab13320413.conf",
+      "sha256": "30c39d17255081de6084e3ace94ad4e8ddd7bccd541feda995f06692f81a0546",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.118-android14-11-gca0ef6d17716-ab13624819.conf",
+      "sha256": "ff4d2b4fbbe013651645f82a6bca1e8dbd58b07fc487403e755b61bfb78dec39",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.134-android14-11-maybe-dirty.conf",
+      "sha256": "f99f85f951f2096db3640d96888a1b5d00cd7aa20c16e7ba613cd4d3e93ac11c",
+      "bytes": 1357
+    },
+    {
+      "file": "6.1.138-android14-11-g0c3d559bcd85-ab14529422.conf",
+      "sha256": "0a919e36bfafc7ec69bbe7477b88e222fd5571cb96c694878854cd4a819cfe0c",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.138-android14-11-g151cf2b6bfbe-ab13719792.conf",
+      "sha256": "d5db423bf5884134bc07deb13852b68f6731b6289a7753745f836f8b2ce55579",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.138-android14-11-g2ecae636cf9b-ab14676408.conf",
+      "sha256": "c79be47bb0adbafa6bee7e937570ea68e7e260a3861d02836c59c2f63a04f738",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.138-android14-11-g44bda9e8f6e9-ab13792638.conf",
+      "sha256": "64a154b45d32c4b462ce3ce7edaa2f0c88fad94718fb1a6a2fc2af0c30404fe1",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.138-android14-11-g51f8c580613d-ab13911623.conf",
+      "sha256": "ac7897b7136fd28909f7de8d2c8ad8d74c7aa852c217760c681544a85f42ffc8",
+      "bytes": 2041
+    },
+    {
+      "file": "6.1.138-android14-11-g6ab8c9a86a33-ab14396278.conf",
+      "sha256": "d11c359508146b12525f847280bca240f9fa3878373c8a869c8cda037d563979",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.138-android14-11-g965475777129-mi.conf",
+      "sha256": "6cd8494401b63506f9aec2a847b4687992bfae2eff9f4c2be05930739a400464",
+      "bytes": 1064
+    },
+    {
+      "file": "6.1.145-android14-11-g09f1c0074ad7-ab14226177.conf",
+      "sha256": "00bd01cb81fe97a6af0d91e3b24263641dec40f90a466c2d8a77029b2dbd2205",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.145-android14-11-g11c274d0441f-ab14259673.conf",
+      "sha256": "fd55e9541301e4f5325862dcff50f08fd525b19d0cf922ac65bf1be0f2c59127",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.145-android14-11-g74d1702dab4d-ab14669069.conf",
+      "sha256": "ddbe5a64f8aa361436ff63082d5b274b2e228f82751f0b77df68ef03523023d3",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.145-android14-11-g9b69cc399ae1-ab14819715.conf",
+      "sha256": "80c07c5191ec38ccd804a7706868f8878c078f48d43a61a196937fc93a052594",
+      "bytes": 2200
+    },
+    {
+      "file": "6.1.145-android14-11-geaa643a2c0ee-ab14763719.conf",
+      "sha256": "f1eab41574c1e04b56ec4d53af5e879141f19d2992a9a1d5f6b78e993d74eb72",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.157-android14-11-g82d681c9b06b-ab14634535.conf",
+      "sha256": "e104c06ee5a2682b5c8152243d8c397ba5ef9894e62d607f48e734251593af1b",
+      "bytes": 1296
+    },
+    {
+      "file": "6.1.157-android14-11-ga8b0b542991e-ab15601211.conf",
+      "sha256": "0ab8362624e9e853629ca950c702f68edc26a82e79aabe788f34db7f241f3824",
+      "bytes": 1724
+    },
+    {
+      "file": "6.1.157-android14-11-gbd23337e42e7-ab14791245.conf",
+      "sha256": "1e9c0a4d2386cad7d8496b9a53c4a30277a19d0d19e5663ffd8b940297d66115",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.162-android14-11-g5e8b0cffebd1-ab15202165.conf",
+      "sha256": "91aad0efc9f5a21ec0baaa651d62ea5631e92516d0e5b5bc8f758c056f82beb8",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.162-android14-11-g752d9c17787d-ab15574904.conf",
+      "sha256": "b4bc2384d17b8f32601ebc5ab949fc598dbfd0079d740a5c45382ccb7072176f",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.162-android14-11-gce140c0e5bf5-ab15450923.conf",
+      "sha256": "86c54d105d970e6550d0a3f7c95ad4d4740c3b1a735be7eb544ad99435299e8e",
+      "bytes": 1080
+    },
+    {
+      "file": "6.1.25-android14-11-maybe-dirty.conf",
+      "sha256": "2a939ced4ccbac373a7e760572396a9091806e2c1458edf3fe584c6346423f2b",
+      "bytes": 988
+    },
+    {
+      "file": "6.1.78-android14-11-gb6577b760481-ab12075023.conf",
+      "sha256": "04036d9494a3030bb477b536ce99c45f1e9a7462c37c84899ca3f0ffc06d7436",
+      "bytes": 1371
+    },
+    {
+      "file": "6.12-template.conf",
+      "sha256": "f4bb8d9948c40d70624a3251669b5a33db8afa51b0633fbcc7bb995cf21cb32b",
+      "bytes": 3685
+    },
+    {
+      "file": "6.12.23-android16-5-g16e473de48a3-abogki462654244-4k.conf",
+      "sha256": "2d990df41b381b9e3f90757e27bc6923e4ad4abcbccb13d703e5e8576b13ef9d",
+      "bytes": 977
+    },
+    {
+      "file": "6.12.23-android16-5-g75e9b1c7ae7c-abogki463945075-4k.conf",
+      "sha256": "76d7bd69bcb7606b631842bf3761a9924dc78ee1e342a7bdc86fdde0fcef5bf0",
+      "bytes": 977
+    },
+    {
+      "file": "6.12.23-android16-5-g82efd98459a2-ab14457512-4k.conf",
+      "sha256": "1fe6e967e07873969034e110b315ffe9cdd69d23e32389c6c2529c3d8d685702",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.23-android16-5-ga8f88ad96df3-ab13929693-4k.conf",
+      "sha256": "142a7bc8e261e02d158623808b73a14e27b27ae3c5ec5ede1a458ed57b61040c",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.23-android16-5-gb2a876903b49-ab14541642-4k.conf",
+      "sha256": "03723f01fb3a350ee3a9128f3912b09175cff2415690de49800b2320570fd210",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.23-android16-5-gf1bdb13583da-ab13761046-4k.conf",
+      "sha256": "31bd2c84831a315200c6cbc2bca480292350146eee39244543970b1310e0a33c",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.30-android16-5-g1750f757fabe-ab13938768-4k.conf",
+      "sha256": "06d0205ba8a21eae63d1e946bfe8a16753dbbcaaf8f38e0707a1bfec7d4433a5",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.30-android16-5-g6e872b4863d6-ab13847919-4k.conf",
+      "sha256": "4d7d6969cbb58faa1e56d4b75062516a5fed8a02d39ff02666b0e2bd46dfe0e8",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.38-android16-5-g1d46253471dd-ab15048002-4k.conf",
+      "sha256": "080084a6d6a5e4ecad90f5fc39cd982b1f72af30c969e47c829c82863a21499e",
+      "bytes": 973
+    },
+    {
+      "file": "6.12.38-android16-5-g3c4da6410bcb-ab13872285-4k.conf",
+      "sha256": "af9c36c52b11a7531411dac440ada7953a0c170ebe06a6586d757eade3da8a5f",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.38-android16-5-g665eafb62659-ab14778838-4k.conf",
+      "sha256": "031f55a24ef2a2ba41f91f432b67210f527316df176442195fe029660ab6f895",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.38-android16-5-g74ad46052215-ab14494108-4k.conf",
+      "sha256": "bf151f30dee5fcfa4cbcfcf9c492fd53efd602899e4d032aecda651ab784835d",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.38-android16-5-g844001fb8721-ab14552068-4k.conf",
+      "sha256": "42c7f1a782d182fb8e55f8ede9488f3fdb0773f35159df4dd4071c5db653f5c8",
+      "bytes": 967
+    },
+    {
+      "file": "6.12.38-android16-5-gb575a0b6e647-ab14355190-4k.conf",
+      "sha256": "3dc5db8abc6ce6d0f61c3add3f7906a14718be52e0abcb558f29ce92f8c06257",
+      "bytes": 1035
+    },
+    {
+      "file": "6.6-template.conf",
+      "sha256": "654100cb74c1b6f93705e0d9bf3ec33c67bc1fe3392f0167320eac91f9665f9b",
+      "bytes": 3683
+    },
+    {
+      "file": "6.6.102-android15-8-gab8eb70a71b8-ab14350911-4k.conf",
+      "sha256": "f7b1f19420b87985440efc5cea1fc600f5e230161583966ad625a7a79e729793",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.102-android15-8-gb01b41c2647c-ab15574720-4k.conf",
+      "sha256": "4375d95cdf65ab74a947424547de06cb334fb1fad53e207637d4a213474c1943",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.102-android15-8-gfe76d1bc97fd-ab14689815-4k.conf",
+      "sha256": "b66497de8c183fb36fbf81299f135c05034fb87fc70a2447ced2b099b5fb6f9c",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-g21be90ecfb5e-ab15480137-4k.conf",
+      "sha256": "94cf4ab6cacf3f6379c02d87fec2e9d8358afcb6d1622d7046f6f766d61213d4",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-g2e6b9c3812c5-ab15114928-4k.conf",
+      "sha256": "f82319b81bb47c351ed1dd5723cf0f83741ecde22ad39ab81c09fddbc4effc14",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-g608a629fedf7-ab15154340-4k.conf",
+      "sha256": "a18e0e74b122d68f203615dc500aa3ba2196a84a1712f10db94ed3b9628380ae",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-g93e223c276e7-abogki500782043-4k.conf",
+      "sha256": "40df6a95de910a0b8e5fc651412fd9fd3f83b105a5e32992ae2cb30c3bfeda82",
+      "bytes": 984
+    },
+    {
+      "file": "6.6.118-android15-8-gbf8cd367de7a-ab15314822-4k.conf",
+      "sha256": "e48ded99cf1112324500a2cf541d400f1183cf52afd659cff7b470f9bb5d039c",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-gc44b714366cc-abogki519650608-4k.conf",
+      "sha256": "681a2fe8e5032fa3a3818ed551fd4baa133fc9ed4520af9789860cb4bca4450f",
+      "bytes": 984
+    },
+    {
+      "file": "6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k.conf",
+      "sha256": "fca68d084721f83b59654ce144d7fc1d03661af9310fa2e9c5ad3dcf9ecd654f",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.118-android15-8-ge58033dc8ea6-abogki498046332-4k.conf",
+      "sha256": "46e6e15b9d10470ffc9b5772fdf06ea3756e143f4059c7bc1808f6d7471421c6",
+      "bytes": 984
+    },
+    {
+      "file": "6.6.118-android15-8-gebdfad32d749-ab15099304-4k.conf",
+      "sha256": "cabb248c7e30c40ddba8fd96f837c109441469bfb1587e4cd44d305fd0261f5d",
+      "bytes": 974
+    },
+    {
+      "file": "6.6.127-android15-8-gb947b5758b2a-ab15580855-4k.conf",
+      "sha256": "d7c3d4e1ee03153734e779e26c366d26dd6661b93ac68c0b53c9756f28f7dd5f",
+      "bytes": 985
+    },
+    {
+      "file": "6.6.30-android15-8-g24ffe62b0a0e-abogki387229724-4k.conf",
+      "sha256": "da4e929a202c36b40554499a1be8ef6a73f1b976936892d65144db0b5a53a233",
+      "bytes": 1677
+    },
+    {
+      "file": "6.6.30-android15-8-g54dcbfbef792-ab12368803-4k.conf",
+      "sha256": "15baa2d47ef84e0d6c5be9c90d94d448aa70d518a9260c29c653db1d00fdf476",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.30-android15-8-g6b55ce738535-4k.conf",
+      "sha256": "77b52d6b41905470ed906c1b5743da88c5eb12c96b8535bbc627cf1f39416031",
+      "bytes": 1193
+    },
+    {
+      "file": "6.6.77-android15-8-g4a507830d890-ab13636293-4k.conf",
+      "sha256": "a65bd7a08b4af53dbe00a859a4649d93dd28f93da12f8d16f6ead1fd7507e1d4",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.77-android15-8-g63ce7556864c-ab13994517-4k.conf",
+      "sha256": "1a436d1fb5e4beff035efba8e0d4f04740339d5d570a4c12cdb5dc0461a45da6",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.77-android15-8-gca30f3b4bef6-abogki440974771-4k.conf",
+      "sha256": "c2d05d5cf3d1b01b735912b94997f50f3cdcb7d80ccb28b1068afb846e3d3f7f",
+      "bytes": 982
+    },
+    {
+      "file": "6.6.89-android15-8-g0889fe95bb10-ab14402178-4k.conf",
+      "sha256": "627a1fe2db0c5e98197a9aa566194c37155cad469b6b186b7b1d4810f6c04d5d",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.89-android15-8-g096cdb6ecefc-ab14358676-4k.conf",
+      "sha256": "fc4cc217be90b9109f43112e58e368713e16919e7f5d79c3f3fadefd5cdbcc59",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.89-android15-8-g42db9ecb036b-ab14487600-4k.conf",
+      "sha256": "fd8d24977ea837917d27c626ae92c8c7a31bacb3d4d138d35751a87ab6cf2ad4",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k.conf",
+      "sha256": "a78f303e03f2bd051ed00190a04c65ad4f4a1a16688f0cb3ede301f53df9de50",
+      "bytes": 1304
+    },
+    {
+      "file": "6.6.89-android15-8-g8e4be6b47e40-ab14134548-4k.conf",
+      "sha256": "99242b7b096a0425f9e89874bd276f769a9b8154876f6f779595c7549de88716",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.89-android15-8-gb99b4586a3ee-ab13754593-4k.conf",
+      "sha256": "5bc6b98d58ac629e65a662eeab6a57dd4b39c95a89d3c90d2097482569be1a7c",
+      "bytes": 972
+    },
+    {
+      "file": "6.6.89-android15-8-gf4dc45704e54-abogki446052083-4k.conf",
+      "sha256": "486c124a69e5f9effdfadf6b2c67f78595ef580857103a25bcc3583d05bf4964",
+      "bytes": 982
+    },
+    {
+      "file": "6.6.92-android15-8-g3637f4904cf5-ab13944661-4k.conf",
+      "sha256": "dc41c73fe750f7bf0297ab868325e63ec558964b2932aba50fd98fa2a299f46b",
+      "bytes": 972
+    },
+    {
+      "file": "credential-6x.conf",
+      "sha256": "ba95a7dc2b14e88ad27074a324fb33249d44e8e689b5f62a8872fff043a86f72",
+      "bytes": 492
+    },
+    {
+      "file": "execution-select-stack.conf",
+      "sha256": "b99a0b38567d23ad9d2d641910141bc724e8e3e33cd07a95940d2e47cca19a3d",
+      "bytes": 309
+    },
+    {
+      "file": "execution-tcp-zerocopy.conf",
+      "sha256": "fdd84d112aae3c7dfbab5c74193e35b188b64024c90c00c9fdb3a07ecb61bf35",
+      "bytes": 283
+    },
+    {
+      "file": "execution-tuning.conf",
+      "sha256": "4908e2f9eed3ee89e119b9ff6c75289209924926f819ff4bee29929ad34ddd4c",
+      "bytes": 988
+    },
+    {
+      "file": "index.conf",
+      "sha256": "db4210556e70be335533cadcc969c5d9c3ad21c75c8724aad28710d4694cdfa4",
+      "bytes": 9710
+    },
+    {
+      "file": "kernelsnitch-6x.conf",
+      "sha256": "2ce2cd22419cb989f274593922519b56b12fd91ec82821997ea1b4018061d9e1",
+      "bytes": 252
+    },
+    {
+      "file": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k.conf",
+      "sha256": "20fc86f351fb619adbf367f2af356ccbba446f2f96b78860daf62cd3859c4580",
+      "bytes": 1724
+    }
+  ],
+  "profileRoot": "ghostlock",
+  "ir": {
+    "module": {
+      "asset": "maplesu/ir/maplesu_ir.ko",
+      "sha256": "8daa1714efb0e5299456a9cc14697992c42d9a25c81d861591a39c876cd877ca",
+      "bytes": 15208,
+      "kcfiInitTypeId": "0x36b1c5a6",
+      "imports": [],
+      "stub": false
+    },
+    "specSection": ".ir_spec",
+    "specs": [
+      {
+        "release": "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k",
+        "asset": "maplesu/ir/6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k.ir.spec",
+        "sha256": "6911d24bc102109a337f13982bfb8d0958a12ed2d3002961cf26b107418f2c04",
+        "bytes": 1040,
+        "imageSha256": "ddd760da9fc14107921d99e1a61f0eeaff5f60be08b554a683491bab0190aa36",
+        "blocks": [
+          "P1",
+          "P3",
+          "P3c"
+        ]
+      },
+      {
+        "release": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+        "asset": "maplesu/ir/6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k.ir.spec",
+        "sha256": "ea9608499a482d13909bf98e54eef7f67bef7a0400249c6e23909274d11fbb76",
+        "bytes": 1040,
+        "imageSha256": "346d51ea1f63413ffa5d99c5c426806291af3573f0a1d66a7621c388e835880e",
+        "blocks": [
+          "P1",
+          "P3",
+          "P3c"
+        ]
+      }
+    ],
+    "root": {
+      "asset": "maplesu/root/maplesu_root.ko",
+      "sha256": "a8dffe06010e23d218117487b0f3743c2cacfd1041c173d6d19bb3dc294c585b",
+      "bytes": 9712,
+      "imports": [
+        "_printk",
+        "register_kprobe",
+        "unregister_kprobe"
+      ],
+      "kcfiInitTypeId": "0x36b1c5a6",
+      "releaseIndependent": true,
+      "purpose": "Ultra target: symbols resolved at load time, no per-release spec"
+    },
+    "l3Module": {
+      "asset": "maplesu/l3/maplesu_l3.ko",
+      "sha256": "df749757b040a2fe60fbc5a0a60568c340e434db7bc65e747db648cf6d066b79",
+      "bytes": 135488,
+      "kernelRelease": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+      "kmi": "android15-6.6",
+      "purpose": "L3 su gate: loaded by the UMH helper from <CE>/maplesu_stage2.ko inside the module's window"
+    },
+    "l3Modules": {
+      "android15-6.6": {
+        "asset": "maplesu/l3/android15-6.6/maplesu_l3.ko",
+        "sha256": "df749757b040a2fe60fbc5a0a60568c340e434db7bc65e747db648cf6d066b79",
+        "bytes": 135488,
+        "kernelRelease": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+        "kmi": "android15-6.6"
+      },
+      "android12-5.10": {
+        "asset": "maplesu/l3/android12-5.10/maplesu_l3.ko",
+        "sha256": "dd7cde2925d00fc0002f93884711c95cdbd67cadde2aee67287a3a22a54cb6e0",
+        "bytes": 79448,
+        "kernelRelease": "5.10.226-android12-9-o-gb4f7990ee2d5",
+        "kmi": "android12-5.10"
+      },
+      "android13-5.15": {
+        "asset": "maplesu/l3/android13-5.15/maplesu_l3.ko",
+        "sha256": "d27db87e53dc0a9659e07ec343d9c9ba1aba27b3a414a7f907909ef7992bb5d7",
+        "bytes": 79400,
+        "kernelRelease": "5.15.167-android13-8-o-01144-gb3f32e037fab",
+        "kmi": "android13-5.15"
+      },
+      "android14-6.1": {
+        "asset": "maplesu/l3/android14-6.1/maplesu_l3.ko",
+        "sha256": "cf502f3ed09df6c7ddb5d1cb1bb59f63bb6f134796840a6c39b95391298d2651",
+        "bytes": 128896,
+        "kernelRelease": "6.1.25-android14-11-o-gf12b379cb280",
+        "kmi": "android14-6.1"
+      },
+      "android16-6.12": {
+        "asset": "maplesu/l3/android16-6.12/maplesu_l3.ko",
+        "sha256": "b690e8d2017b57aa73b87b38d1975611ed9d9f227bd7885f430c1fc4c7585978",
+        "bytes": 135552,
+        "kernelRelease": "6.12.58-android16-6-g376529f3e739-ab15072794-4k",
+        "kmi": "android16-6.12"
+      },
+      "android17-6.18": {
+        "asset": "maplesu/l3/android17-6.18/maplesu_l3.ko",
+        "sha256": "27ef191393193bc630b753768597e25b755b974675592ab0b6217064f30a99a6",
+        "bytes": 134536,
+        "kernelRelease": "6.18.21-android17-5-gf957accaf563-ab15926176-4k",
+        "kmi": "android17-6.18"
+      }
+    },
+    "canary": {
+      "asset": "maplesu/ir/maplesu_ir-canary.ko",
+      "sha256": "8aa2fb6fe8168a83ea0770513a2780bbd7076816b471c173ea96217245a7d73e",
+      "bytes": 8440,
+      "purpose": "loader-contract canary; bring-up probes only"
+    },
+    "canaryHelper": null,
+    "canaryHelperPath": null,
+    "mode": "product"
+  },
+  "maplesu93260": {
+    "source": "\u6839\u4e4b\u4f7f\u9b54-\u6e90\u7801-3.8.10",
+    "kernelRelease": "6.12.58-android16-6-gdd6fd5c98918-abogki543627742-4k",
+    "defaultProfile": "maplesu-93260-61258-gdd6fd",
+    "catalog": {
+      "url": "https://github.com/Yunnijian/Shark",
+      "commit": "2af72cb8959fae5f1c7f929a649db5e546334cef",
+      "license": "GPL-3.0",
+      "note": "Release strings, variant names and model hints are factual entries taken from Shark's public support table (README, tag v2.2.2). No Shark code is copied; every declared entry stays non-runnable until this project packages that kernel build's own payload, symbol snapshot and address table."
+    },
+    "profiles": [
+      {
+        "id": "maplesu-93260-61258-gdd6fd",
+        "releases": [
+          "6.12.58-android16-6-gdd6fd5c98918-abogki543627742-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.58",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PD2546",
+          "iQOO 15 Ultra"
+        ],
+        "payloadKey": "maplesu-93260-61258-gdd6fd",
+        "engine": "retained",
+        "kernelRelease": "6.12.58-android16-6-gdd6fd5c98918-abogki543627742-4k",
+        "addresses": {
+          "imageBase": "ffffffc080000000",
+          "kprobeTable": "ffffffc08279f6e8",
+          "loadModule": "ffffffc080502688",
+          "moduleNotifyList": "ffffffc0825d7d28",
+          "traceModuleNotify": "ffffffc08057d2a4",
+          "traceSysExit": "ffffffc0826d93e0"
+        },
+        "files": [
+          {
+            "device": "louise",
+            "asset": "maplesu-93260/payload/cred_bootstrap",
+            "sha256": "6b890e5f44c8f0918e0e6a84ada952c6492f0744284b4873c258f7d71ff40cef",
+            "bytes": 91488,
+            "gzip": false,
+            "decodedSha256": "6b890e5f44c8f0918e0e6a84ada952c6492f0744284b4873c258f7d71ff40cef",
+            "decodedBytes": 91488
+          },
+          {
+            "device": "louise_cmd.sh",
+            "asset": "maplesu-93260/payload/root_dispatcher.sh",
+            "sha256": "77d320b92d95798459c00e30b9805eea5574475518ae4dfebbb7806a83032e59",
+            "bytes": 2019,
+            "gzip": false,
+            "decodedSha256": "77d320b92d95798459c00e30b9805eea5574475518ae4dfebbb7806a83032e59",
+            "decodedBytes": 2019
+          },
+          {
+            "device": "probe",
+            "asset": "maplesu-93260/payload/kprobe_trigger.bin",
+            "sha256": "468685e883d9712e89b116e7b1efc34728e52b43259946239fbfaee78813d4dc",
+            "bytes": 257427,
+            "gzip": true,
+            "decodedSha256": "1b7da65023ee4a5015ae120624696d98fc9c962f6bae1cbc9a5294657e6fb40d",
+            "decodedBytes": 1059616
+          },
+          {
+            "device": "PD2546-symbols.json",
+            "asset": "maplesu-93260/payload/kallsyms_6.12.58.bin",
+            "sha256": "ac8f75a03c79ef5017925c35fd9847df38461168cd25373a46eb69511c6000b3",
+            "bytes": 1416457,
+            "gzip": true,
+            "decodedSha256": "8f7238a1e5bf288534b3316806d2c7b7fd1a566778f17041dfb48f3c97e282be",
+            "decodedBytes": 15394695
+          }
+        ]
+      },
+      {
+        "id": "plant-61821-f957accaf563",
+        "engine": "plant",
+        "releases": [
+          "6.18.21-android17-5-gf957accaf563-ab15926176-4k"
+        ],
+        "variant": "CVE-2026-98260-6.18",
+        "kmi": "android17-6.18",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PYB110",
+          "OnePlus 16"
+        ],
+        "payloadKey": "plant-61821-f957accaf563",
+        "kernelRelease": "6.18.21-android17-5-gf957accaf563-ab15926176-4k",
+        "runner": "plant-61821",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61821",
+          "sha256": "e8c2530af2f4cd02d37d043d08ce3246f1aa0909e2814448b8beeab4a99ce460",
+          "bytes": 48184,
+          "gzip": false,
+          "decodedSha256": "e8c2530af2f4cd02d37d043d08ce3246f1aa0909e2814448b8beeab4a99ce460",
+          "decodedBytes": 48184
+        }
+      },
+      {
+        "id": "plant-61821-7fcbffcad3e1",
+        "engine": "plant",
+        "releases": [
+          "6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k"
+        ],
+        "variant": "CVE-2026-98260-6.18",
+        "kmi": "android17-6.18",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PYB110",
+          "OnePlus 16"
+        ],
+        "payloadKey": "plant-61821-7fcbffcad3e1",
+        "kernelRelease": "6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k",
+        "runner": "plant-61821",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61821",
+          "sha256": "e8c2530af2f4cd02d37d043d08ce3246f1aa0909e2814448b8beeab4a99ce460",
+          "bytes": 48184,
+          "gzip": false,
+          "decodedSha256": "e8c2530af2f4cd02d37d043d08ce3246f1aa0909e2814448b8beeab4a99ce460",
+          "decodedBytes": 48184
+        }
+      },
+      {
+        "id": "plant-61269-242e1a07f878",
+        "engine": "plant",
+        "releases": [
+          "6.12.69-android16-6-g242e1a07f878-ab15865446-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.69",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PLK110",
+          "OnePlus 15",
+          "PLZ110",
+          "OnePlus 15T",
+          "PMS110",
+          "OnePlus Ace7 Pro",
+          "PYF110",
+          "OnePlus Ace7",
+          "PLR110",
+          "OnePlus Ace6T",
+          "PMB110",
+          "OnePlus Ace6 Ultra",
+          "OPD2513",
+          "OnePlus Pad3 Pro",
+          "OPD2515",
+          "OPPO Pad Mini",
+          "OPD2511",
+          "OPPO Pad 5 Pro",
+          "PMA110",
+          "OPPO Find X9 Ultra",
+          "PLG110",
+          "OPPO Find X9 Pro",
+          "PLJ110",
+          "OPPO Find X9",
+          "PME110EX",
+          "OPPO Find X9s Pro",
+          "PMX110",
+          "OPPO Find X10",
+          "RMX5200",
+          "Realme GT8 Pro",
+          "RMX8899",
+          "Realme Neo8"
+        ],
+        "payloadKey": "plant-61269-242e1a07f878",
+        "kernelRelease": "6.12.69-android16-6-g242e1a07f878-ab15865446-4k",
+        "runner": "plant-61269",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61269",
+          "sha256": "440388e7bd4c8cb34437117eec361079216d66eb591abbc9da25ce7fd7ebe901",
+          "bytes": 47216,
+          "gzip": false,
+          "decodedSha256": "440388e7bd4c8cb34437117eec361079216d66eb591abbc9da25ce7fd7ebe901",
+          "decodedBytes": 47216
+        }
+      },
+      {
+        "id": "plant-61269-5fd39602326e",
+        "engine": "plant",
+        "releases": [
+          "6.12.69-android16-6-g5fd39602326e-ab16372235-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.69",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PLK110",
+          "OnePlus 15",
+          "PLZ110",
+          "OnePlus 15T",
+          "PMS110",
+          "OnePlus Ace7 Pro",
+          "PYF110",
+          "OnePlus Ace7",
+          "PLR110",
+          "OnePlus Ace6T",
+          "PMB110",
+          "OnePlus Ace6 Ultra",
+          "OPD2513",
+          "OnePlus Pad3 Pro",
+          "OPD2515",
+          "OPPO Pad Mini",
+          "OPD2511",
+          "OPPO Pad 5 Pro",
+          "PMA110",
+          "OPPO Find X9 Ultra",
+          "PLG110",
+          "OPPO Find X9 Pro",
+          "PLJ110",
+          "OPPO Find X9",
+          "PME110EX",
+          "OPPO Find X9s Pro",
+          "PMX110",
+          "OPPO Find X10",
+          "RMX5200",
+          "Realme GT8 Pro",
+          "RMX8899",
+          "Realme Neo8"
+        ],
+        "payloadKey": "plant-61269-5fd39602326e",
+        "kernelRelease": "6.12.69-android16-6-g5fd39602326e-ab16372235-4k",
+        "runner": "plant-61269",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61269",
+          "sha256": "440388e7bd4c8cb34437117eec361079216d66eb591abbc9da25ce7fd7ebe901",
+          "bytes": 47216,
+          "gzip": false,
+          "decodedSha256": "440388e7bd4c8cb34437117eec361079216d66eb591abbc9da25ce7fd7ebe901",
+          "decodedBytes": 47216
+        }
+      },
+      {
+        "id": "plant-61238-844001fb8721",
+        "engine": "plant",
+        "releases": [
+          "6.12.38-android16-5-g844001fb8721-ab14552068-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.38",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PLR110",
+          "OnePlus Ace6T",
+          "RMX8899",
+          "Realme Neo8"
+        ],
+        "payloadKey": "plant-61238-844001fb8721",
+        "kernelRelease": "6.12.38-android16-5-g844001fb8721-ab14552068-4k",
+        "runner": "plant-61238",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61238",
+          "sha256": "010b1c4426456e215616609bff263e8f5965fe109d3fe1ab4f95dbb351b7f271",
+          "bytes": 46920,
+          "gzip": false,
+          "decodedSha256": "010b1c4426456e215616609bff263e8f5965fe109d3fe1ab4f95dbb351b7f271",
+          "decodedBytes": 46920
+        }
+      },
+      {
+        "id": "plant-61258-7704a1ae279b",
+        "engine": "plant",
+        "releases": [
+          "6.12.58-android16-6-g7704a1ae279b-ab15213644-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.58",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "OPD2513",
+          "OnePlus Pad3 Pro",
+          "OPD2515",
+          "OPPO Pad Mini"
+        ],
+        "payloadKey": "plant-61258-7704a1ae279b",
+        "kernelRelease": "6.12.58-android16-6-g7704a1ae279b-ab15213644-4k",
+        "runner": "plant-61258",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61258",
+          "sha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "bytes": 88136,
+          "gzip": false,
+          "decodedSha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "decodedBytes": 88136
+        }
+      },
+      {
+        "id": "plant-61258-0a092cc0037a",
+        "engine": "plant",
+        "releases": [
+          "6.12.58-android16-6-g0a092cc0037a-abogki521987229-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.58",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "vivo",
+          "iQOO"
+        ],
+        "payloadKey": "plant-61258-0a092cc0037a",
+        "kernelRelease": "6.12.58-android16-6-g0a092cc0037a-abogki521987229-4k",
+        "runner": "plant-61258",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61258",
+          "sha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "bytes": 88136,
+          "gzip": false,
+          "decodedSha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "decodedBytes": 88136
+        }
+      },
+      {
+        "id": "plant-61258-690108013dcc",
+        "engine": "plant",
+        "releases": [
+          "6.12.58-android16-6-g690108013dcc-abogki576129896-4k"
+        ],
+        "variant": "CVE-2026-98260-6.12.58",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "vivo",
+          "iQOO"
+        ],
+        "payloadKey": "plant-61258-690108013dcc",
+        "kernelRelease": "6.12.58-android16-6-g690108013dcc-abogki576129896-4k",
+        "runner": "plant-61258",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61258",
+          "sha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "bytes": 88136,
+          "gzip": false,
+          "decodedSha256": "e2096ce9903a7ab804f15faefeeb955730259bde9f96d0fbd53de7efcef190ca",
+          "decodedBytes": 88136
+        }
+      },
+      {
+        "id": "plant-61223-41f4cb1fa7c7",
+        "engine": "plant",
+        "releases": [
+          "6.12.23-android16-5-g41f4cb1fa7c7-abogki465038634-4k"
+        ],
+        "variant": "CVE-2026-98260-vivo-6.12.23",
+        "kmi": "android16-6.12",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "vivo V2505A",
+          "iQOO"
+        ],
+        "payloadKey": "plant-61223-41f4cb1fa7c7",
+        "kernelRelease": "6.12.23-android16-5-g41f4cb1fa7c7-abogki465038634-4k",
+        "runner": "plant-61223",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-61223",
+          "sha256": "f492283c410e7a421cee83a043eee770d727b83d921c1eb6d5670500f0ef4b18",
+          "bytes": 47208,
+          "gzip": false,
+          "decodedSha256": "f492283c410e7a421cee83a043eee770d727b83d921c1eb6d5670500f0ef4b18",
+          "decodedBytes": 47208
+        }
+      },
+      {
+        "id": "plant-66118-9bc34d5b0c79",
+        "engine": "plant",
+        "releases": [
+          "6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k"
+        ],
+        "variant": "CVE-2026-98260-6.6.118",
+        "kmi": "android15-6.6",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "PLQ110",
+          "OnePlus Ace6",
+          "PKR110",
+          "OnePlus Ace5 Pro",
+          "PKJ110",
+          "OPPO Find X8 Ultra",
+          "RMX6699",
+          "Realme GT8",
+          "PLE110",
+          "OPPO K13 Turbo Pro"
+        ],
+        "payloadKey": "plant-66118-9bc34d5b0c79",
+        "kernelRelease": "6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k",
+        "runner": "plant-66118",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-66118",
+          "sha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "bytes": 47808,
+          "gzip": false,
+          "decodedSha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "decodedBytes": 47808
+        }
+      },
+      {
+        "id": "plant-66118-c4127a25dcf3",
+        "engine": "plant",
+        "releases": [
+          "6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k"
+        ],
+        "variant": "CVE-2026-98260-6.6.118",
+        "kmi": "android15-6.6",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "OPD2413",
+          "OnePlus Pad2 Pro",
+          "PKH110",
+          "OPPO Find N5",
+          "OPD2409",
+          "OPPO Pad4 Pro"
+        ],
+        "payloadKey": "plant-66118-c4127a25dcf3",
+        "kernelRelease": "6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k",
+        "runner": "plant-66118",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-66118",
+          "sha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "bytes": 47808,
+          "gzip": false,
+          "decodedSha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "decodedBytes": 47808
+        }
+      },
+      {
+        "id": "plant-66127-d489d4ad2a70",
+        "engine": "plant",
+        "releases": [
+          "6.6.127-android15-8-gd489d4ad2a70-abogki567717946-4k"
+        ],
+        "variant": "CVE-2026-98260-vivo-6.6.127",
+        "kmi": "android15-6.6",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "vivo PD2454",
+          "iQOO"
+        ],
+        "payloadKey": "plant-66127-d489d4ad2a70",
+        "kernelRelease": "6.6.127-android15-8-gd489d4ad2a70-abogki567717946-4k",
+        "runner": "plant-66127",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-66127",
+          "sha256": "d28abdd10c24a317f2f9ccb273f907a375c13a52b321a914f7fd7deeb15ad319",
+          "bytes": 85208,
+          "gzip": false,
+          "decodedSha256": "d28abdd10c24a317f2f9ccb273f907a375c13a52b321a914f7fd7deeb15ad319",
+          "decodedBytes": 85208
+        }
+      },
+      {
+        "id": "plant-66118-a812a1946391",
+        "engine": "plant",
+        "releases": [
+          "6.6.118-android15-8-ga812a1946391-abogki576098434-4k"
+        ],
+        "variant": "CVE-2026-98260-6.6.118",
+        "kmi": "android15-6.6",
+        "kernelUapi": 6,
+        "pageSize": "4k",
+        "models": [
+          "AAK-AN00",
+          "HONOR WIN RT"
+        ],
+        "payloadKey": "plant-66118-a812a1946391",
+        "kernelRelease": "6.6.118-android15-8-ga812a1946391-abogki576098434-4k",
+        "runner": "plant-66118",
+        "runnerFile": {
+          "asset": "maplesu-93260/plant/plant-66118",
+          "sha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "bytes": 47808,
+          "gzip": false,
+          "decodedSha256": "d3abc5588fdd3bcf8aeec7e0c7f9406ca4dc7123ff48f9e84f56d8662ee3078d",
+          "decodedBytes": 47808
+        }
+      }
+    ],
+    "files": [
+      {
+        "device": "louise",
+        "asset": "maplesu-93260/payload/cred_bootstrap",
+        "sha256": "6b890e5f44c8f0918e0e6a84ada952c6492f0744284b4873c258f7d71ff40cef",
+        "bytes": 91488,
+        "gzip": false,
+        "decodedSha256": "6b890e5f44c8f0918e0e6a84ada952c6492f0744284b4873c258f7d71ff40cef",
+        "decodedBytes": 91488
+      },
+      {
+        "device": "louise_cmd.sh",
+        "asset": "maplesu-93260/payload/root_dispatcher.sh",
+        "sha256": "77d320b92d95798459c00e30b9805eea5574475518ae4dfebbb7806a83032e59",
+        "bytes": 2019,
+        "gzip": false,
+        "decodedSha256": "77d320b92d95798459c00e30b9805eea5574475518ae4dfebbb7806a83032e59",
+        "decodedBytes": 2019
+      },
+      {
+        "device": "probe",
+        "asset": "maplesu-93260/payload/kprobe_trigger.bin",
+        "sha256": "468685e883d9712e89b116e7b1efc34728e52b43259946239fbfaee78813d4dc",
+        "bytes": 257427,
+        "gzip": true,
+        "decodedSha256": "1b7da65023ee4a5015ae120624696d98fc9c962f6bae1cbc9a5294657e6fb40d",
+        "decodedBytes": 1059616
+      },
+      {
+        "device": "PD2546-symbols.json",
+        "asset": "maplesu-93260/payload/kallsyms_6.12.58.bin",
+        "sha256": "ac8f75a03c79ef5017925c35fd9847df38461168cd25373a46eb69511c6000b3",
+        "bytes": 1416457,
+        "gzip": true,
+        "decodedSha256": "8f7238a1e5bf288534b3316806d2c7b7fd1a566778f17041dfb48f3c97e282be",
+        "decodedBytes": 15394695
+      }
+    ],
+    "declared": []
+  }
+}

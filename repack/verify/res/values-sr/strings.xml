@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="close_sheet">Затворите табелу</string>
+    <string name="default_error_message">Унос је неважећи</string>
+    <string name="default_popup_window_title">Искачући прозор</string>
+    <string name="home">Почетна</string>
+    <string name="home_click_to_install">Додирните да бисте инсталирали</string>
+    <string name="home_lkm_custom">Прилагођено</string>
+    <string name="home_not_installed">Није инсталирано</string>
+    <string name="home_working_version">Верзија: %s</string>
+    <string name="in_progress">У току</string>
+    <string name="indeterminate">Делимично означено</string>
+    <string name="m3c_bottom_sheet_collapse_description">Скупите доњу табелу</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Одбаците доњу табелу</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Идентификатор за превлачење</string>
+    <string name="m3c_bottom_sheet_expand_description">Проширите доњу табелу</string>
+    <string name="m3c_bottom_sheet_pane_title">Доња табела</string>
+    <string name="m3c_dialog">Дијалог</string>
+    <string name="m3c_search_bar_search">Претрага</string>
+    <string name="m3c_snackbar_pane_title">Обавештење</string>
+    <string name="m3c_suggestions_available">Предлози су у наставку</string>
+    <string name="not_selected">Није изабрано</string>
+    <string name="profile_flags_desc_no_new_privs">Sprečava dalje podizanje privilegija putem MapleSU-a u okviru ovog root profila.</string>
+    <string name="require_kernel_version">Потребно је ажурирати кернел. Додирните за инсталирање.</string>
+    <string name="require_kernel_version_gki">Потребно је ажурирати кернел.</string>
+    <string name="require_manager_version">Потребно је ажурирати менаџер.</string>
+    <string name="save_log">Сачувај Дневнике</string>
+    <string name="selected">Изабрано</string>
+    <string name="settings_kernel_umount">Kernel umount</string>
+    <string name="settings_kernel_umount_summary">Ponašanje umount-a na nivou kernela kontrolisano od strane KernelSU-a</string>
+    <string name="settings_sucompat">Preusmeri su binarni fajl</string>
+    <string name="settings_sucompat_summary">Preusmeri /system/bin/su na ksud za aplikacije sa dozvolom Superkorisnika u Profilu aplikacije; efektivno samo za nove procese.</string>
+    <string name="state_empty">Празно</string>
+    <string name="state_off">Искључено</string>
+    <string name="state_on">Укључено</string>
+    <string name="switch_role">Прекидач</string>
+    <string name="tab">Картица</string>
+    <string name="template_percent">%1$d посто.</string>
+    <string name="tooltip_description">објашњење</string>
+    <string name="tooltip_label">прикажи објашњење</string>
+</resources>

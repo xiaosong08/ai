@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ui_d_decoration_anchors">
+        <item>Center</item>
+        <item>Top</item>
+        <item>Bottom</item>
+        <item>Custom crop</item>
+    </string-array>
+    <string-array name="ui_d_gravity_modes">
+        <item>Normal</item>
+        <item>Flip horizontal</item>
+        <item>Flip vertical</item>
+        <item>Rotate 180 degrees</item>
+    </string-array>
+</resources>
